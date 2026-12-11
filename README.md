@@ -10,4 +10,4 @@ This repository contains the team's requirements, project-management records, de
 - `design/V-1.0/`: UML diagrams and editable sources maintained by the design team.
 - `testing/V-1.0/`: test cases and test summaries.
 
-Planning information is taken from the RPMS project report. Ceremony templates and planned schedules are not evidence that meetings or implementation have occurred. Update them with genuine team records before submission.
+
