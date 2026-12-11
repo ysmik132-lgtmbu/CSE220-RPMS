@@ -14,4 +14,3 @@ This folder contains the exported UML diagrams for the Rental Property Managemen
 | Use-case diagram 1 | `use-case-diagram-1.drawio.png` |
 | Use-case diagram 2 | `use-case-diagram-2.drawio.png` |
 
-The PNG exports are the submission format agreed by the team. Editable UML source files are not required. The diagrams should be read together with the requirements in `../requirements/V-1.0/`.
