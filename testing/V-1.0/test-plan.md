@@ -14,7 +14,7 @@ This plan records the test design and paper-based simulated walkthrough for RPMS
 
 | Task | Story | Requirement | Feature |
 |---|---|---|---|
-| T-05 | US-05 | FR-05 | Property search by location and price range |
+| T-05 | US-05 | FR-05 | Property search by location, property type, and price range |
 | T-06 | US-06 | FR-06 | Property detail view |
 | T-10 | US-10 | FR-10 | Tenant payment history |
 | T-11 | US-11 | FR-11 | Maintenance request submission and status |
@@ -39,7 +39,7 @@ All other scenarios are marked Pass (Simulated) because the paper-based walkthro
 
 ## 5. Questionnaire and maintenance decision
 
-The supplied questionnaire export contains four response rows, three from target stakeholder roles. Decision RG-01 makes the initial maintenance description optional while requiring authentication, a valid rental/property association, and an issue category. TC-T-11-05 tests submission without an initial description; TC-T-11-03 tests a missing required category.
+The supplied questionnaire export contains four response rows, three from target stakeholder roles. The maintenance activity diagram requires a description before submission. The request is linked to a property, starts with Open status, and can move to In Progress and Resolved. TC-T-11-03 covers submission without a description; TC-T-11-05 covers the status progression.
 
 ## 6. Entry conditions and limitations
 
