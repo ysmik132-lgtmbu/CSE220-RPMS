@@ -5,9 +5,9 @@ Rental Property Management System — CSE 220 Principles of Software Engineering
 This repository contains the team's requirements, project-management records, design exports, and testing documentation for a software-engineering simulation.
 
 ## Project structure
-- `requirements/V-1.0/`: functional and non-functional requirements.
+- `requirements/V-1.0/`: functional and non-functional requirements, simulated stakeholder analysis, and requirements-gathering record.
 - `project-management/`: product backlog, sprint task assignments, ceremony examples, Gantt schedule, Trello evidence, and version-control records.
-- `design/`: exported UML diagram images. Editable Draw.io source files still need to be added by the design owner.
+- `design/`: exported UML diagram images.
 - `testing/V-1.0/`: Abhinash's test plan, 32 planned test cases for T-05/T-06/T-10/T-11, questionnaire record and analysis, test summary, and report-ready Section 13 update.
 - `FINAL_SUBMISSION_AUDIT.md`: cross-project audit and outstanding actions.
 
