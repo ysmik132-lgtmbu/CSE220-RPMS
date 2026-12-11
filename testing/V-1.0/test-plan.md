@@ -1,7 +1,7 @@
 # RPMS Test Plan
 
 **Document ID:** DOC-05-TC  
-**Version:** V-1.4  
+**Version:** V-1.5  
 **Prepared by:** Abhinash  
 **Project:** Rental Property Management System (RPMS)  
 **Status:** Simulated walkthrough completed; real software execution not performed
@@ -49,6 +49,10 @@ A real software test cycle requires approved requirements, a testable build or p
 
 No real application defect was observed. TC-T-05-05 is a simulated failure used for the coursework record; it is not assigned a real defect ID. If a real test later fails, create a BUG identifier and record reproduction steps, severity, owner, status, and retest outcome.
 
-## 8. Conclusion
+## 8. Maintenance documentation
+
+A planned maintenance runbook is included at `maintenance-runbook.md`. It describes a future procedure only; no live maintenance or deployment has been performed.
+
+## 9. Conclusion
 
 The simulated walkthrough records one failure out of 32 cases. The failure highlights the need for validation when the minimum rent is greater than the maximum rent. Actual software execution is still required before making claims about the implemented system.
