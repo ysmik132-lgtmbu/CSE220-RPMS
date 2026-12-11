@@ -1,7 +1,7 @@
 # RPMS Test Plan
 
 **Document ID:** DOC-05-TC  
-**Version:** V-1.1  
+**Version:** V-1.2  
 **Prepared by:** Abhinash  
 **Project:** Rental Property Management System (RPMS)  
 **Status:** Test design package; execution not performed
