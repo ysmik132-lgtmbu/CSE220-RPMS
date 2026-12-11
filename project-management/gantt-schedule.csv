@@ -12,3 +12,15 @@ G-09,Admin functions and tests,SP-2,Weeks 4–5,2026-11-23,2026-12-06,14,"Pema; 
 G-10,Sprint 2 review and retrospective,SP-2,End of Week 5,2026-12-05,2026-12-06,2,All,Scheduled (simulated),"T-07; T-08; T-09; T-10; T-11; T-12"
 G-11,Final documentation and deployment plan,Post-Sprint,Week 6,2026-12-07,2026-12-10,4,All,Scheduled (simulated),
 G-12,Final report review and submission,Post-Sprint,Week 6,2026-12-11,2026-12-13,3,All,Scheduled (simulated),
+T-01,"Registration form and required fields",SP-1,"Full sprint window",2026-11-09,2026-11-22,14,Pema,"Scheduled (simulated)",T-01
+T-02,"Login and role access flow",SP-1,"Full sprint window",2026-11-09,2026-11-22,14,Bhudev,"Scheduled (simulated)",T-02
+T-03,"Property listing form and data fields",SP-1,"Full sprint window",2026-11-09,2026-11-22,14,Bhudev,"Scheduled (simulated)",T-03
+T-04,"Listing update and removal rules",SP-1,"Full sprint window",2026-11-09,2026-11-22,14,Pema,"Scheduled (simulated)",T-04
+T-05,"Property search and filter function",SP-1,"Full sprint window",2026-11-09,2026-11-22,14,Abhinash,"Scheduled (simulated)",T-05
+T-06,"Property detail view",SP-1,"Full sprint window",2026-11-09,2026-11-22,14,Abhinash,"Scheduled (simulated)",T-06
+T-07,"Rental application workflow",SP-2,"Full sprint window",2026-11-23,2026-12-06,14,Bhudev,"Scheduled (simulated)",T-07
+T-08,"Owner application decision process",SP-2,"Full sprint window",2026-11-23,2026-12-06,14,Pema,"Scheduled (simulated)",T-08
+T-09,"Rental agreement data fields",SP-2,"Full sprint window",2026-11-23,2026-12-06,14,Bhudev,"Scheduled (simulated)",T-09
+T-10,"Payment history view",SP-2,"Full sprint window",2026-11-23,2026-12-06,14,Abhinash,"Scheduled (simulated)",T-10
+T-11,"Maintenance request form and status",SP-2,"Full sprint window",2026-11-23,2026-12-06,14,Abhinash,"Scheduled (simulated)",T-11
+T-12,"Administrator user and listing controls",SP-2,"Full sprint window",2026-11-23,2026-12-06,14,Pema,"Scheduled (simulated)",T-12
