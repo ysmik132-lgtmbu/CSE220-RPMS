@@ -18,7 +18,7 @@ This is a working checklist. It distinguishes completed documentation updates fr
 | Trello | No changes requested. Existing boards and cards are left untouched. |
 | Trello screenshots | Team confirms screenshot evidence is already done. No screenshot changes are planned. |
 | T-09 ownership difference | Left unchanged because it is a minor documentation discrepancy and not necessary to resolve at this stage. |
-| Test execution | A paper-based simulated walkthrough is recorded for all 32 Abhinash cases. No working RPMS build or actual software execution is claimed. |
+| Test execution | A paper-based simulated walkthrough is recorded for all 32 Abhinash cases: 31 Pass (Simulated) and 1 Fail (Simulated). The failure is TC-T-05-05, a hypothetical invalid-rent-range validation issue. No working RPMS build or actual software execution is claimed. |
 
 ## 2. Requirements and stakeholder documentation
 
@@ -37,7 +37,7 @@ Abhinash's package covers assigned tasks T-05, T-06, T-10, and T-11:
 - Eight cases per ticket: four positive and four negative.
 - All four testing levels represented: Unit, Integration, System, and UAT.
 - All 32 cases have simulated result notes and the execution mode `Simulated Walkthrough`.
-- All 32 are marked `Pass (Simulated)`; this is a paper-based coursework outcome, not an actual software pass.
+- 31 are marked `Pass (Simulated)` and one, TC-T-05-05, is marked `Fail (Simulated)`; these are paper-based coursework outcomes, not actual software test results.
 - TC-T-11-05 is a positive case for submitting without an initial description.
 - TC-T-11-03 is a negative case for submitting without the required issue category.
 
