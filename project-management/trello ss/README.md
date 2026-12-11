@@ -1,3 +1,13 @@
-# Trello Screenshots
+# Trello Screenshot Evidence
 
-This folder is reserved for Trello board screenshots used as project evidence.
+This folder stores the team's screenshots of the RPMS Trello boards.
+
+## Current screenshot files
+
+- `Screenshot 2026-12-11 at 10.45.31.png`
+- `Screenshot 2026-12-11 at 10.48.07.png`
+- `Screenshot 2026-12-11 at 10.48.23.png`
+- `Screenshot 2026-12-11 at 10.48.31.png`
+- `Screenshot 2026-12-11 at 10.48.55.png`
+
+The team has confirmed that screenshot evidence is complete. This file only indexes the existing evidence; it does not modify Trello boards, cards, or screenshots.
