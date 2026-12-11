@@ -17,16 +17,10 @@ This repository contains the group's requirements, design diagrams, project-mana
 
 ## Team responsibilities
 
-- **Pema:** stakeholder analysis, user stories, README and project-management documentation.
+- **Pema:** stakeholder analysis, user stories,and project-management documentation.
 - **Bhudev:** functional and non-functional requirements and UML design.
-- **Abhinash:** test planning and testing documentation for T-05, T-06, T-10, and T-11.
+- **Abhinash:** test planning and testing documentation.
 
-## Important project decisions
-
-- The UML diagrams are supplied as PNG exports. Editable UML source files are not required for this submission.
-- Maintenance decision **RG-01** is reflected in FR-11, US-11, the feature notes, and the test cases. An initial maintenance description is optional; the tenant, rental/property association, and issue category stays required required.
-- The final DOCX report will be updated after the repository documentation is finalized.
-- Existing Trello boards and screenshot evidence are retained without changes.
 
 ## Simulation and evidence status
 
