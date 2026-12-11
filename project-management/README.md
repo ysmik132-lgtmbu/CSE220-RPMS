@@ -36,16 +36,16 @@ These dates are illustrative planning dates, not a statement that every activity
 
 ## Trello evidence
 
-Ten screenshot files have been uploaded to the existing `trello ss/` folder on the Pema branch:
+Ten screenshot files are stored together in the `trello ss/` folder on the Pema branch:
 https://github.com/ysmik132-lgtmbu/CSE220-RPMS/tree/Pema/project-management/trello%20ss
 
-The dedicated `product-backlog-trello-screenshots/`, `sprint1-trello-screenshots/`, and `sprint2-trello-screenshots/` folders are retained as optional organization folders; the ten uploaded screenshots are not missing and should not be re-uploaded.
+The separate screenshot placeholder folders were removed because the evidence is already consolidated in `trello ss/`. No screenshots were deleted.
 
 The Pema and Bhudev cards corresponding to their assigned tasks (T-01, T-04, T-08, T-12; T-02, T-03, T-07, T-09) are in the Done lists, their completion flags are set, and their descriptions now state the report reference and that completion refers to design/documentation artifacts in this simulated project. Abhinash's task cards were not changed.
 
-## Remaining Trello member-assignment item
+## Remaining Trello card-detail evidence
 
-The Sprint 1 and Sprint 2 boards currently show only Pema as a board member. The card descriptions record the owners specified in Section 7.3, but Trello's actual card-member assignment fields are empty. Only Pema is currently a member of the Sprint 1 and Sprint 2 boards; Bhudev must be added using his own Trello account before his cards can be assigned. Do not assign another person's account or treat description text as a real Trello member assignment. A design checklist has been added to Pema's T-01 card and its three documentation checks are complete. The remaining card-detail evidence gap is the real priority label and card assignee; the existing board labels are unnamed and no suitable label-creation action is available through the connected Trello access. Capture the required card-detail screenshot after adding the proper label and assignee.
+The Sprint 1 and Sprint 2 boards currently show only Pema as a board member. The card descriptions record the owners specified in Section 7.3, but Trello's actual card-member assignment fields are empty. This is a current board-state note, not a separate requirement to add a member. A design checklist has been added to Pema's T-01 card and its three documentation checks are complete. The card-detail evidence should show the required story points, priority label, assignee, and checklist where available.
 
 ## Status and evidence integrity
 
