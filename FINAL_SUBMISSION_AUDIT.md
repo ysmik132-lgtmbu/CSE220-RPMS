@@ -3,7 +3,7 @@
 **Audit date:** 11 December 2026  
 **Repository reviewed:** https://github.com/ysmik132-lgtmbu/CSE220-RPMS  
 **Default branch:** main  
-**Abhinash working branch:** Abhinash  
+**Latest documentation update branch:** Abhinash-README-Audit-Fix  
 **Purpose:** Track repository status, decisions, and remaining actions against the RPMS report and CSE 220 assignment guide.
 
 This checklist separates completed repository documentation from work intentionally deferred until final report preparation.
@@ -53,14 +53,17 @@ The failed case is a hypothetical coursework outcome, not an observed applicatio
 - PR #5 (Bhudev requirements and UML exports): merged.
 - PR #6 (Abhinash initial testing package): closed without merging because it was superseded by PR #7.
 - PR #7 (expanded Abhinash testing package): merged.
+- PR #8 (README and final submission audit updates): merged.
+- PR #9 (revert of PR #8): merged; it temporarily restored the previous README and audit versions.
+- PR #10 (restoration of the seven README/audit updates): merged after an approval from the separate `ysmik132-lgtmbu` account.
 
-The current `Abhinash` branch is being used for the README and submission-audit consistency update. The branch is based on the current `main` content so the PR does not reintroduce outdated testing files or duplicate already-merged work.
+The latest README and audit restoration is on `main` through PR #10. PR #7's testing package remains intact. PR #10 did not change Trello boards/cards, screenshot files, requirements, UML exports, respondent-level questionnaire data, or the deferred final DOCX report.
 
 ## 5. Remaining actions
 
 ### Abhinash
-- README and audit consistency update: prepare and submit through the current `Abhinash` branch.
-- Keep all simulated results clearly distinguished from actual software execution.
+- Keep simulated results clearly distinguished from actual software execution.
+- The README and audit restoration is complete and merged through PR #10.
 
 ### Whole team
 - Review and confirm decision RG-01 and the corresponding FR-11 / US-11 wording.
