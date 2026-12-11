@@ -1,24 +1,21 @@
 # RPMS Testing Workspace
 
 **Document ID:** DOC-05-TC  
-**Version:** V-1.3  
+**Version:** V-1.4  
 **Owner:** Abhinash  
-**Status:** Test design and simulated walkthrough completed; real software execution not performed
-
-This folder contains Abhinash's testing deliverables for the Rental Property Management System (RPMS), aligned with the project report and CSE 220 Lesson 8 assignment guide.
+**Status:** Test design and simulated walkthrough documented; real software execution not performed
 
 ## Files
 
-- `test-plan.md`: scope, testing levels, entry/exit conditions, simulated walkthrough method, and limitations.
-- `test-cases.csv`: 32 test cases covering T-05, T-06, T-10, and T-11; each ticket has four positive and four negative cases. Each row records a simulated result and execution mode.
-- `test-summary.csv`: counts by testing level. All 32 are recorded as Pass (Simulated), not actual software passes.
+- `test-plan.md`: scope, testing levels, simulated walkthrough method, results, and limitations.
+- `test-cases.csv`: 32 cases for T-05, T-06, T-10, and T-11, with simulated result notes and execution-mode labels.
+- `test-summary.csv`: 31 Pass (Simulated), 1 Fail (Simulated), and 0 pending.
 - `questionnaire.md`: published questionnaire link and administration record.
-- `questionnaire-analysis.md`: aggregated findings from the supplied response export; three target stakeholder responses and one general/out-of-scope response.
-- `../../requirements/V-1.0/stakeholder-analysis.md` and `../../requirements/V-1.0/requirements-gathering.md`: simulated stakeholder analysis and requirements-gathering record based on the questionnaire.
-- `feature-design.md`: design notes updated with questionnaire feedback and open decisions.
-- `maintenance-runbook.md`: planned MNT-01 backup and verification procedure, to be used only when a database exists.
+- `questionnaire-analysis.md`: aggregated findings from the supplied response export.
+- `feature-design.md`: design notes and open decisions.
+- `maintenance-runbook.md`: planned maintenance procedure for use only when a database exists.
 - `version-history.md`: document version record.
-- `report-section-13-update.md`: report-ready testing section update for the final DOCX report.
+- `report-section-13-update.md`: report-ready testing section draft.
 
 ## Traceability
 
@@ -29,8 +26,6 @@ This folder contains Abhinash's testing deliverables for the Rental Property Man
 | T-10 | US-10 | FR-10 | SP-2 |
 | T-11 | US-11 | FR-11 | SP-2 |
 
-## Important status rules
+## Simulated result note
 
-The test register records a **Simulated Walkthrough** for all 32 scenarios. The status `Pass (Simulated)` means the paper-based scenario assumes the expected outcome. It does not mean the RPMS application was run or passed. No working build, test environment, runtime logs, or application screenshots were supplied. Keep this distinction when using these results in the report.
-
-Questionnaire responses are requirements input, not test results. The current simulated draft applies decision RG-01 to FR-11/US-11 and the maintenance test cases; team/instructor review is still required.
+A paper-based walkthrough is recorded for all 32 cases: **31 Pass (Simulated)** and **1 Fail (Simulated)**. The failure is TC-T-05-05: the simulated outcome assumes an invalid rent range is accepted rather than rejected with validation feedback. This is a hypothetical coursework result, not an observed application defect. No working build, test environment, runtime logs, or application screenshots were supplied. Do not present these outcomes as actual software testing.
