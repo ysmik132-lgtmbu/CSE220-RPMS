@@ -52,11 +52,11 @@ Questionnaire responses are requirements input, not test execution results. The 
 - PR #2 (Pema project-management contribution): merged.
 - PR #3 (Pema follow-up project-management changes): merged.
 - PR #4 (Pema Trello evidence): merged.
-- PR #5 (Bhudev requirements and UML exports): open; awaiting review/merge.
-- PR #6 (Abhinash initial testing package): open; superseded by the expanded update in PR #7.
-- PR #7 (Abhinash testing package and requirements updates): open; latest update branch is awaiting review/merge.
+- PR #5 (Bhudev requirements and UML exports): merged.
+- PR #6 (Abhinash initial testing package): closed without merging because it was superseded by PR #7.
+- PR #7 (Abhinash testing package and requirements updates): merged.
 
-Do not claim any open pull request is merged until GitHub confirms it. PR #7 contains the expanded testing package and supersedes the earlier PR #6 content; after PR #7 is merged, PR #6 can be closed as superseded to avoid duplicate contributions.
+PR #7 is the merged source of the expanded Abhinash testing package. PR #6 was closed to avoid merging duplicate versions of the same testing files.
 
 ## 5. Remaining actions
 
@@ -67,8 +67,7 @@ Do not claim any open pull request is merged until GitHub confirms it. PR #7 con
 
 ### Whole team
 - Review and approve decision RG-01 and the corresponding FR-11 / US-11 wording.
-- Review and merge PR #7 through the normal GitHub process.
-- Close PR #6 as superseded after PR #7 is merged.
+- PR #5, PR #6, and PR #7 have been resolved: #5 and #7 are merged; #6 is closed as superseded.
 - Update the final DOCX report at the end, including the approved requirements, stakeholder analysis, questionnaire findings, simulated testing summary, and version history.
 - Complete final formatting, references, names, and submission checks at that stage.
 
