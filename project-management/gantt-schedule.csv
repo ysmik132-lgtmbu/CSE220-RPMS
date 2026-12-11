@@ -1,14 +1,14 @@
 Gantt ID,Task,Phase/Sprint,Planned Timing,Start Date,End Date,Duration (Days),Owner,Status,Linked Sprint Task IDs
-G-00,Topic approval and team setup,Pre-Sprint,Week 1,,,,All,Planned,
-G-01,Requirement gathering and stakeholder analysis,Pre-Sprint,Week 1,,,,Pema,Planned,
-G-02,Backlog and initial requirements,Pre-Sprint,Week 1,,,,"Pema; Bhudev",Planned,
-G-03,Repository and Trello setup,Pre-Sprint,Week 1,,,,"Abhinash; Pema",Planned,
-G-04,Core user and property features,SP-1,Weeks 2–3,,,,"All",Planned,"T-01; T-02; T-03; T-04; T-05; T-06"
-G-05,Property search and detail design,SP-1,Weeks 2–3,,,,"Bhudev; Abhinash",Planned,"T-05; T-06"
-G-06,"Sprint 1 tests, review, retrospective",SP-1,End of Week 3,,,,"All",Planned,"T-01; T-02; T-03; T-04; T-05; T-06"
-G-07,Rental application and approval features,SP-2,Weeks 4–5,,,,"All",Planned,"T-07; T-08"
-G-08,"Agreement, payment, and maintenance design",SP-2,Weeks 4–5,,,,"Bhudev; Abhinash",Planned,"T-09; T-10; T-11"
-G-09,Admin functions and tests,SP-2,Weeks 4–5,,,,"Pema; Abhinash",Planned,"T-12"
-G-10,Sprint 2 review and retrospective,SP-2,End of Week 5,,,,"All",Planned,"T-07; T-08; T-09; T-10; T-11; T-12"
-G-11,Final documentation and deployment plan,Post-Sprint,Week 6,,,,"All",Planned,
-G-12,Final report review and submission,Post-Sprint,Week 6,,,,"All",Planned,
+G-00,Topic approval and team setup,Pre-Sprint,Week 1,2026-11-02,2026-11-03,2,All,Scheduled (simulated),
+G-01,Requirement gathering and stakeholder analysis,Pre-Sprint,Week 1,2026-11-03,2026-11-05,3,Pema,Scheduled (simulated),
+G-02,Backlog and initial requirements,Pre-Sprint,Week 1,2026-11-05,2026-11-07,3,"Pema; Bhudev",Scheduled (simulated),
+G-03,Repository and Trello setup,Pre-Sprint,Week 1,2026-11-06,2026-11-08,3,"Abhinash; Pema",Scheduled (simulated),
+G-04,Core user and property features,SP-1,Weeks 2–3,2026-11-09,2026-11-22,14,All,Scheduled (simulated),"T-01; T-02; T-03; T-04; T-05; T-06"
+G-05,Property search and detail design,SP-1,Weeks 2–3,2026-11-09,2026-11-22,14,"Bhudev; Abhinash",Scheduled (simulated),"T-05; T-06"
+G-06,"Sprint 1 tests, review, retrospective",SP-1,End of Week 3,2026-11-21,2026-11-22,2,All,Scheduled (simulated),"T-01; T-02; T-03; T-04; T-05; T-06"
+G-07,Rental application and approval features,SP-2,Weeks 4–5,2026-11-23,2026-12-06,14,All,Scheduled (simulated),"T-07; T-08"
+G-08,"Agreement, payment, and maintenance design",SP-2,Weeks 4–5,2026-11-23,2026-12-06,14,"Bhudev; Abhinash",Scheduled (simulated),"T-09; T-10; T-11"
+G-09,Admin functions and tests,SP-2,Weeks 4–5,2026-11-23,2026-12-06,14,"Pema; Abhinash",Scheduled (simulated),"T-12"
+G-10,Sprint 2 review and retrospective,SP-2,End of Week 5,2026-12-05,2026-12-06,2,All,Scheduled (simulated),"T-07; T-08; T-09; T-10; T-11; T-12"
+G-11,Final documentation and deployment plan,Post-Sprint,Week 6,2026-12-07,2026-12-10,4,All,Scheduled (simulated),
+G-12,Final report review and submission,Post-Sprint,Week 6,2026-12-11,2026-12-13,3,All,Scheduled (simulated),
