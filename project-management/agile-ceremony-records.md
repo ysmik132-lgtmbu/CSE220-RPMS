@@ -95,3 +95,11 @@
 | SP-2 retrospective | 6 Dec 2026 | Simulated example |
 
 **Record integrity:** These entries are supplied as simulated course-project records only. Replace or supplement them with actual meeting notes and screenshots if genuine ceremony evidence is required by the instructor.
+
+
+## Version history
+
+| Version | Date | Author | Reviewer | Change description |
+|---|---|---|---|---|
+| V-1.0 | 11 Dec 2026 | Pema | Not recorded | Initial SP-1 and SP-2 ceremony record/template. |
+| V-1.1 | 11 Dec 2026 | Pema | Not recorded | Aligned the simulated records with Section 7.4, sprint task ownership and the simulated Gantt dates; clarified that these are examples rather than proof of real meetings. |
