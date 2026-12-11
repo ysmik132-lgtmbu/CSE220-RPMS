@@ -34,7 +34,7 @@ The cases cover Unit, Integration, System, and UAT levels. No working build, tes
 
 ## Maintenance decision RG-01
 
-For T-11 / FR-11, an initial description is optional. The tenant must be authenticated, have a valid rental/property association, and select an issue category. The request receives a trackable status, and the tenant can add or update the description later. TC-T-11-05 covers submission without an initial description; TC-T-11-03 covers a missing required issue category.
+For T-11 / FR-11, the tenant must provide a description before submitting the request. The request is linked to a property, starts with Open status, and can be updated by the owner to In Progress and Resolved. TC-T-11-03 covers a missing description; TC-T-11-05 covers the status progression.
 
 ## GitHub status
 
