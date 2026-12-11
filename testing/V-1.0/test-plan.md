@@ -1,18 +1,16 @@
 # RPMS Test Plan
 
 **Document ID:** DOC-05-TC  
-**Version:** V-1.3  
+**Version:** V-1.4  
 **Prepared by:** Abhinash  
 **Project:** Rental Property Management System (RPMS)  
 **Status:** Simulated walkthrough completed; real software execution not performed
 
 ## 1. Purpose
 
-This plan defines the test design and the recorded simulated walkthrough for RPMS. It follows Section 13 of the project report and Step 6 of the CSE 220 Lesson 8 assignment guide. The project is a software-engineering simulation. The outcomes below are paper-based assumed results used to complete the coursework simulation; they are not observations from a working application.
+This plan records the test design and paper-based simulated walkthrough for RPMS. The project is a software-engineering simulation. Outcomes are assumed for coursework and are not observations from a working application.
 
 ## 2. Testing scope
-
-This Abhinash package covers the four feature tasks assigned in Section 7.3 of the project report:
 
 | Task | Story | Requirement | Feature |
 |---|---|---|---|
@@ -21,60 +19,36 @@ This Abhinash package covers the four feature tasks assigned in Section 7.3 of t
 | T-10 | US-10 | FR-10 | Tenant payment history |
 | T-11 | US-11 | FR-11 | Maintenance request submission and status |
 
-The package does not replace test coverage for the remaining requirements or work assigned to Pema and Bhudev.
+## 3. Test design
 
-## 3. Test design target and versioning
+The register contains 32 cases: eight per task, with four positive and four negative cases per task. It covers Unit (9), Integration (8), System (8), and UAT (7) levels.
 
-Step 6 of the assignment guide recommends at least eight test cases per ticket, including four positive and four negative cases. This package contains 32 cases:
+## 4. Simulated walkthrough method and results
 
-- T-05: 8 cases (4 positive, 4 negative)
-- T-06: 8 cases (4 positive, 4 negative)
-- T-10: 8 cases (4 positive, 4 negative)
-- T-11: 8 cases (4 positive, 4 negative)
+A paper-based walkthrough was recorded on **11 December 2026**. **Tester:** Abhinash (simulated project role). **Build/version:** Not applicable; no working RPMS build was supplied. **Evidence:** the simulated test register in this repository; no runtime logs or application screenshots are claimed.
 
-**Total: 32 cases.** The test specification is DOC-05-TC V-1.3.
+The CSV records the assumed result for each scenario and identifies the execution mode as `Simulated Walkthrough`. The simulated results are:
 
-## 4. Testing levels
+- **31 Pass (Simulated)**
+- **1 Fail (Simulated)**
+- **0 Pending / Not Executed**
 
-All four required testing levels are represented:
+The failed scenario is **TC-T-05-05**, where a minimum rent greater than the maximum rent is accepted and produces an empty result rather than the expected validation message. This is a simulated defect scenario, not an observed application defect. It is recorded to show how a failure would be documented in the coursework simulation.
 
-- **Unit:** checks an individual function or component.
-- **Integration:** checks connected modules.
-- **System:** checks a complete feature flow against the requirement.
-- **User acceptance testing (UAT):** checks whether a feature supports the intended user task.
+All other scenarios are marked Pass (Simulated) because the paper-based walkthrough assumes the expected outcome. These are not actual software passes and do not prove that the software works.
 
-The register contains Unit 9, Integration 8, System 8, and UAT 7 cases.
+## 5. Questionnaire and maintenance decision
 
-## 5. Questionnaire input
+The supplied questionnaire export contains four response rows, three from target stakeholder roles. Decision RG-01 makes the initial maintenance description optional while requiring authentication, a valid rental/property association, and an issue category. TC-T-11-05 tests submission without an initial description; TC-T-11-03 tests a missing required category.
 
-The published questionnaire is linked in `questionnaire.md`. The supplied response export contains four response rows, of which three selected a target stakeholder role. Aggregated findings are recorded in `questionnaire-analysis.md`.
+## 6. Entry conditions and limitations
 
-The simulated requirements decision RG-01 resolves the maintenance-description conflict for this draft: the initial description is optional, while authentication, a valid rental/property association, and an issue category are required. TC-T-11-05 is a positive case for submitting without an initial description; TC-T-11-03 is a negative case for omitting the required category.
+A real software test cycle requires approved requirements, a testable build or prototype, sample accounts and records, documented expected results, and an agreed environment. These were not available for actual execution. This simulated walkthrough is a paper-based coursework activity only.
 
-## 6. Test data and environment
+## 7. Defect handling
 
-Only fictional sample records are used in this paper-based exercise. No real tenant identities, bank details, rental payment information, or private property-owner information are used. Suggested records include sample locations, fictional property listings, fictional tenant accounts, and sample payment/maintenance records.
+No real application defect was observed. TC-T-05-05 is a simulated failure used for the coursework record; it is not assigned a real defect ID. If a real test later fails, create a BUG identifier and record reproduction steps, severity, owner, status, and retest outcome.
 
-The report states that RPMS records payment information but does not process bank transactions. Payment-history scenarios therefore cover display and access to stored records only.
+## 8. Conclusion
 
-## 7. Entry conditions
-
-For a real software test cycle, the team would need an approved requirement, a testable build or prototype, sample accounts and records, documented expected results, and an agreed environment. These conditions were not available for actual execution. The current activity is therefore recorded only as a simulated walkthrough.
-
-## 8. Exit conditions
-
-For this simulated exercise, each of the 32 cases has a recorded assumed outcome. This does not establish that the software works. A real test cycle must record observed results, defects, owners, severity, and retest outcomes.
-
-## 9. Simulated execution record
-
-A paper-based walkthrough was recorded for all 32 cases on **11 December 2026**. **Tester:** Abhinash (simulated project role). **Build/version:** Not applicable; no working RPMS build was supplied. **Evidence:** simulated test register in this repository; no application screenshots or runtime logs are claimed.
-
-The `Actual Result` field is deliberately labelled “Simulated walkthrough” and describes an assumed outcome based on the documented scenario. The `Execution Mode` field is set to `Simulated Walkthrough`. All 32 statuses are `Pass (Simulated)` because the paper-based walkthrough assumes the expected behaviour for the coursework model. These are not actual software passes and must not be reported as proof of implementation, deployment, or successful testing.
-
-## 10. Defect handling
-
-No real defects were observed because no application was run. No defect IDs are created. If a real test later fails, create a defect using BUG-01, BUG-02, and so on, and record the linked test, reproduction steps, severity, owner, status, and retest result.
-
-## 11. Limitations
-
-The report's initial test table lists 20 cases. This package expands Abhinash's four assigned tickets to the recommended eight cases per ticket. It does not claim all 12 requirements have eight cases each. The simulated results complete a paper-based coursework walkthrough only; actual execution requires a working RPMS build and test environment.
+The simulated walkthrough records one failure out of 32 cases. The failure highlights the need for validation when the minimum rent is greater than the maximum rent. Actual software execution is still required before making claims about the implemented system.
