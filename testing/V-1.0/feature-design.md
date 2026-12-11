@@ -1,9 +1,9 @@
 # Abhinash Feature Design Notes
 
 **Document ID:** DOC-04-DSGN-ABH  
-**Version:** V-1.2  
+**Version:** V-1.3  
 **Owner:** Abhinash  
-**Status:** Initial design proposal with questionnaire feedback for team review
+**Status:** Feature design notes updated; proposed behaviour only, not implemented
 
 These notes address only the tasks assigned to Abhinash in Section 7.3 of the RPMS project report. They describe proposed screen behaviour and data shown; they do not claim that the application has been implemented.
 
@@ -40,7 +40,7 @@ The project scope also mentions property type and availability as search criteri
 
 Three target stakeholders answered the questionnaire. Two preferred typing minimum and maximum rent; two preferred automatic swapping when the minimum exceeds the maximum; two preferred suggestions for nearby or similar properties when there are no results. All three rated exact filter matching 4/5. The location-only question was answered “only the cheapest properties” by all three, but this should be clarified because FR-05 does not specify that location-only searches must return only the cheapest listings.
 
-Do not change FR-05 or the acceptance criteria until the team confirms the intended behaviour.
+The current simulated test case TC-T-05-05 uses validation feedback as its expected behaviour. The questionnaire preference for automatic swapping has not been approved as a formal requirement, so the test expectation remains provisional until the team decides the rule. Its simulated failure is not evidence of an implemented defect.
 
 ### Acceptance criteria from the report
 
@@ -128,7 +128,7 @@ All three target stakeholder respondents selected “allow it and ask for detail
 
 **Decision RG-01 for this simulated project:** The description is optional at initial submission. A request still requires an authenticated tenant, a valid rental/property association, and an issue category. The request receives a trackable initial status, and the tenant can add or update its description later.
 
-This decision has been applied consistently to FR-11, US-11, the backlog acceptance criteria, and test case TC-T-11-05. TC-T-11-03 now checks the negative case of submitting without the required issue category. The decision is recorded in `requirements/V-1.0/requirements-gathering.md` and is subject to team/instructor review.
+This decision has been applied consistently to FR-11, US-11, the backlog acceptance criteria, and test case TC-T-11-05. TC-T-11-03 checks the negative case of submitting without the required issue category. The decision is recorded in `requirements/V-1.0/requirements-gathering.md` and remains subject to team/instructor review.
 
 All three respondents wanted to view only recent past requests. The word “recent” has no agreed time period yet, so it is not added as a measurable requirement in this version.
 
@@ -145,4 +145,11 @@ The questionnaire suggests that authentication, clear navigation, and clear erro
 | T-10 | US-10 | FR-10 | TC-T-10-01 to TC-T-10-08 |
 | T-11 | US-11 | FR-11 | TC-T-11-01 to TC-T-11-08 |
 
-Review open decisions with the team. Only approved changes should be reflected in the requirements and test register.
+## Open decisions
+
+- Confirm the invalid rent-range behaviour for T-05: validation warning or automatic swapping.
+- Confirm the preferred handling of failed property images and missing optional details for T-06.
+- Confirm the preferred payment-history ordering for T-10.
+- Define what “recent” means for maintenance request history before treating it as a measurable requirement.
+
+Only team-approved decisions should be reflected as formal requirements. These notes are design proposals, not implementation evidence.
