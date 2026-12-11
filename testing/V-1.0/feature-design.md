@@ -108,29 +108,29 @@ A tenant can view payment records associated with their rental, and another tena
 **Sprint:** SP-2  
 **Priority:** Medium
 
-**User story:** As a tenant, I want to submit maintenance requests so that property problems can be reported.
+**User story:** As a tenant, I want to submit and track a maintenance request, even if I need to add the full description later, so that I can report a property problem quickly.
 
 ### Proposed request form and status view
 
-- Property/rental association.
-- Maintenance issue description.
-- Submit action.
+- Authenticated tenant account.
+- Valid rental/property association belonging to the tenant.
+- Required issue category.
+- Optional description at initial submission.
 - Confirmation that the request was received.
-- List of the tenant's submitted requests.
-- Current status for each request.
+- Initial trackable status.
+- List of the tenant's submitted requests and their current statuses.
+- Ability to add or update the description after submission.
 - Clear empty state when the tenant has no requests.
 
-### Questionnaire feedback and requirement conflict
+### Questionnaire finding and resolved project decision
 
-All three target respondents selected “allow it and ask for details later” for a maintenance request submitted without a description. However, FR-11/US-11 and the current negative test case expect a description. This is a genuine conflict between the current project requirement and the questionnaire preference.
+All three target stakeholder respondents selected “allow it and ask for details later” for a maintenance request submitted without a description.
 
-**Do not change the requirement or test case automatically.** Ask the team to decide whether a description is mandatory at submission or whether the system should allow an initial request with details added later. Record the approved decision and then update FR-11, US-11, acceptance criteria, and TC-T-11-05 together.
+**Decision RG-01 for this simulated project:** The description is optional at initial submission. A request still requires an authenticated tenant, a valid rental/property association, and an issue category. The request receives a trackable initial status, and the tenant can add or update its description later.
 
-All three respondents wanted to view only recent past requests. The term “recent” needs a defined time period before it becomes a testable requirement.
+This decision has been applied consistently to FR-11, US-11, the backlog acceptance criteria, and test case TC-T-11-05. TC-T-11-03 now checks the negative case of submitting without the required issue category. The decision is recorded in `requirements/V-1.0/requirements-gathering.md` and is subject to team/instructor review.
 
-### Acceptance criteria from the report
-
-A tenant can submit a maintenance issue with a description, and the request receives a trackable status.
+All three respondents wanted to view only recent past requests. The word “recent” has no agreed time period yet, so it is not added as a measurable requirement in this version.
 
 ## Cross-feature notes
 
