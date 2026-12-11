@@ -1,0 +1,6 @@
+"Test Level","Planned Cases","Positive Cases","Negative Cases","Passed","Failed","Pending / Not Executed"
+"Unit","9","5","4","0","0","9"
+"Integration","8","4","4","0","0","8"
+"System","8","4","4","0","0","8"
+"UAT","7","3","4","0","0","7"
+"TOTAL","32","16","16","0","0","32"
