@@ -1,6 +1,6 @@
 # RPMS UML Design Exports
 
-This folder contains the exported UML diagrams for the Rental Property Management System (RPMS), Version 1.0.
+This folder contains the exported UML diagrams for the Rental Property Management System (RPMS).
 
 ## Diagram files
 
