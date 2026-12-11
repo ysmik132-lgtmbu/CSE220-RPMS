@@ -1,7 +1,7 @@
 # RPMS Project Management Evidence
 
 **Document ID:** DOC-09-PM  
-**Version:** V-1.1
+**Version:** V-1.2
 
 ## Trello boards
 
@@ -16,12 +16,13 @@
 - `sprint1-tasks.csv` and `sprint2-tasks.csv`: sprint task breakdowns.
 - `gantt-schedule.csv`: G-00 to G-12 schedule rows with simulated calendar dates, end dates, durations, owners, phases, and links to T-01 to T-12.
 - `gantt-chart.svg`: visual Gantt chart for the same simulated six-week schedule.
+- `report-section-11-gantt.md`: report-ready replacement for Section 11, using unique Gantt IDs and retaining links to sprint task IDs.
 - `agile-ceremony-records.md`: clearly labeled simulated stand-up, review, and retrospective examples aligned with Sections 7.1–7.4 of DOC-01. These are not claims of real meetings or substitutes for genuine evidence if required.
 - `version-control.md`: artifact versioning record.
 
 ## ID consistency with DOC-01
 
-Section 7.3 uses T-01 to T-12 for sprint tasks. Section 11 should use G-00 to G-12 for Gantt activity rows so that the Gantt identifiers do not overlap with sprint task identifiers. Each Gantt row links back to the relevant T-ID(s) where applicable. Keep T-01 to T-12 unchanged in the backlog, sprint task sheets, and Trello cards.
+Section 7.3 uses T-01 to T-12 for sprint tasks. Section 11 should use G-00 to G-12 for Gantt activity rows so that the Gantt identifiers do not overlap with sprint task identifiers. Each Gantt row links back to the relevant T-ID(s) where applicable. Keep T-01 to T-12 unchanged in the backlog, sprint task sheets, and Trello cards. Use `report-section-11-gantt.md` to replace the current Section 11 in the report.
 
 ## Simulated schedule
 
@@ -40,7 +41,11 @@ https://github.com/ysmik132-lgtmbu/CSE220-RPMS/tree/Pema/project-management/trel
 
 The dedicated `product-backlog-trello-screenshots/`, `sprint1-trello-screenshots/`, and `sprint2-trello-screenshots/` folders are retained as optional organization folders; the ten uploaded screenshots are not missing and should not be re-uploaded.
 
-The Pema and Bhudev cards corresponding to their assigned tasks (T-01, T-04, T-08, T-12; T-02, T-03, T-07, T-09) have been marked complete in Trello and their descriptions now state the report reference and that the completion refers to design/documentation artifacts in this simulated project. Abhinash's task cards are outside this Pema/Bhudev status update.
+The Pema and Bhudev cards corresponding to their assigned tasks (T-01, T-04, T-08, T-12; T-02, T-03, T-07, T-09) are in the Done lists, their completion flags are set, and their descriptions now state the report reference and that completion refers to design/documentation artifacts in this simulated project. Abhinash's task cards were not changed.
+
+## Remaining Trello member-assignment item
+
+The Sprint 1 and Sprint 2 boards currently show only Pema as a board member. The card descriptions record the owners specified in Section 7.3, but Trello's actual card-member assignment fields are empty. Bhudev must be added to both boards using his own Trello account before his cards can be assigned to him. Do not assign another person's account or treat the description text as a real Trello member assignment. The assignment guide's card-detail screenshot requirement should be checked again after this is corrected.
 
 ## Status and evidence integrity
 
