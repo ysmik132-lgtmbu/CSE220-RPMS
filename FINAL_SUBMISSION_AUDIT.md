@@ -24,8 +24,7 @@ This checklist separates completed repository documentation from work intentiona
 
 Included records:
 - `requirements/V-1.0/stakeholder-analysis.md`: stakeholder groups, needs, interest, and influence.
-- `requirements/V-1.0/requirements-gathering.md`: questionnaire method, supplied response summary, findings, traceability, and RG-01.
-- `requirements/V-1.0/functional-requirements.md` and `.csv`: FR-11 updated to match RG-01.
+- `requirements/V-1.0/requirements-gathering.md`: questionnaire method, supplied response summary, findings, traceability.
 - `project-management/product-backlog.md` and `.csv`: US-11 and acceptance criteria updated to match FR-11.
 
 The supplied export contained four rows: three target stakeholder responses and one general/out-of-scope response. Only aggregate findings are committed; respondent-level data is not included in the public repository. RG-01 and the corresponding FR-11 / US-11 wording remain subject to team confirmation.
