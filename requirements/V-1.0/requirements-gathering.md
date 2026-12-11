@@ -44,7 +44,7 @@ The optional open-response questions did not contain written comments in the sup
 
 | Feature area | Finding from target responses | Requirement implication |
 |---|---|---|
-| Property search | Respondents selected location/rent-related filters, typed rent limits were preferred by two, and all three rated exact filter matching 4/5. | Retain location and price-range search in FR-05. Add clear validation and accurate matching to the test design. |
+| Property search | Respondents selected location/rent-related filters, typed rent limits were preferred by two, and all three rated exact filter matching 4/5. | Retain location, property type, and price-range search in FR-05, matching D-ACT-01. Add clear validation and accurate matching to the test design. |
 | Search behaviour | Two preferred automatically swapping minimum and maximum rent values; two preferred nearby/similar suggestions when there were no matches. | Record these as preferences for team review. They do not change FR-05 until approved. |
 | Property details | Respondents valued property information, and preferences differed on photo failure and missing optional fields. | Keep description, location, rent, photos, and availability in FR-06. Document a clear fallback for missing images and details. |
 | Payment history | All three rated privacy of their own payment records 4/5. Two preferred login redirection for unauthenticated access. | Keep tenant-specific access control in FR-10 and its acceptance criteria. |
@@ -75,7 +75,7 @@ The optional open-response questions did not contain written comments in the sup
 
 | Finding / decision | Requirement | User story | Test coverage |
 |---|---|---|---|
-| Search by location and price range | FR-05 | US-05 | TC-T-05-01 to TC-T-05-08 |
+| Search by location, property type, and price range | FR-05 | US-05 | TC-T-05-01 to TC-T-05-08 |
 | Display property information and images | FR-06 | US-06 | TC-T-06-01 to TC-T-06-08 |
 | Protect tenant payment history | FR-10 | US-10 | TC-T-10-01 to TC-T-10-08 |
 | Submit maintenance request with description and property association | FR-11 | US-11 | TC-T-11-01 to TC-T-11-08 |
