@@ -2,10 +2,10 @@
 
 **Project:** Rental Property Management System (RPMS)  
 **Document ID:** DOC-01-PB  
-**Version:** V-1.0  
+**Version:** V-1.1  
 **Status:** Draft for team review
 
-Total planned backlog: **48 story points**. The following user-story wording and acceptance criteria are transcribed from Sections 5 and 5.2 of the project report.
+Total planned backlog: **48 story points**. The user stories and acceptance criteria follow the project report, with the maintenance request story clarified in V-1.1 after questionnaire review.
 
 | ID | User Story | Epic | Priority | Points | Acceptance Criteria | Initial Status |
 |---|---|---|---|---:|---|---|
@@ -19,7 +19,7 @@ Total planned backlog: **48 story points**. The following user-story wording and
 | US-08 | As an owner, I want to approve or reject rental applications so that I can select tenants. | EP-04 | High | 5 | The owner can view applications for their own listings and approve or reject them; the status is updated. | To Do |
 | US-09 | As an owner, I want to create rental agreements so that rental conditions are documented. | EP-04 | Medium | 5 | The owner can record rent amount, rental period, start date, and tenant details in an agreement. | To Do |
 | US-10 | As a tenant, I want to view my rent payment history so that I can track previous payments. | EP-05 | Medium | 3 | A tenant can view payment records associated with their rental; another tenant's records are not visible. | To Do |
-| US-11 | As a tenant, I want to submit maintenance requests so that property problems can be reported. | EP-05 | Medium | 3 | A tenant can submit a maintenance issue with a description; the request receives a trackable status. | To Do |
+| US-11 | As a tenant, I want to submit and track a maintenance request, even if I need to add the full description later, so that I can report a property problem quickly. | EP-05 | Medium | 3 | A logged-in tenant can submit a request linked to an associated rental and issue category without an initial description; the request receives a trackable status; the tenant can add or update the description later; another tenant cannot view the request. | To Do |
 | US-12 | As an administrator, I want to manage users and property listings so that the platform remains organized. | EP-01 | Medium | 5 | An administrator can view and manage user accounts and listings; ordinary users cannot access administrator functions. | To Do |
 
 ## Epics
@@ -31,3 +31,7 @@ Total planned backlog: **48 story points**. The following user-story wording and
 | EP-03 | Property Search | US-05, US-06 |
 | EP-04 | Rental Management | US-07, US-08, US-09 |
 | EP-05 | Payment and Maintenance | US-10, US-11 |
+
+## Change note
+
+V-1.1 updates US-11 to match the revised FR-11 behaviour: a maintenance request can be submitted with a valid rental/property association and issue category before the tenant adds a full description. This is a simulated requirements decision informed by the supplied questionnaire responses and recorded for team review.
