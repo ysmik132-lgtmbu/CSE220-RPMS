@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="590" viewBox="0 0 1100 590">
+<rect width="1100" height="590" fill="#ffffff"/>
+<text x="28" y="34" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#172033">RPMS Agile Gantt Schedule</text>
+<text x="28" y="57" font-family="Arial,sans-serif" font-size="12" fill="#596579">Simulated six-week plan · 2 November–13 December 2026 · DOC-01 Sections 7 and 11</text>
+<g font-family="Arial,sans-serif" font-size="12" fill="#263247">
+<text x="28" y="88" font-weight="700">Gantt ID / Activity</text>
+<text x="935" y="88" font-weight="700">Owner</text>
+</g>
+<g stroke="#d9e0ea" stroke-width="1">
+<line x1="330" y1="95" x2="330" y2="525"/><line x1="442" y1="95" x2="442" y2="525"/><line x1="554" y1="95" x2="554" y2="525"/><line x1="666" y1="95" x2="666" y2="525"/><line x1="778" y1="95" x2="778" y2="525"/><line x1="890" y1="95" x2="890" y2="525"/>
+<line x1="330" y1="110" x2="890" y2="110"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="11" fill="#43516a" text-anchor="middle">
+<text x="386" y="104">Week 1</text><text x="498" y="104">Week 2</text><text x="610" y="104">Week 3</text><text x="722" y="104">Week 4</text><text x="834" y="104">Week 5</text><text x="946" y="104">Week 6</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="10" fill="#64748b">
+<text x="330" y="545">Nov 2</text><text x="442" y="545">Nov 9</text><text x="554" y="545">Nov 16</text><text x="666" y="545">Nov 23</text><text x="778" y="545">Nov 30</text><text x="890" y="545">Dec 7</text><text x="970" y="545">Dec 13</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="11" fill="#253149">
+<text x="28" y="132">G-00 · Topic approval and team setup</text>
+<text x="28" y="164">G-01 · Requirement gathering / stakeholders</text>
+<text x="28" y="196">G-02 · Backlog and initial requirements</text>
+<text x="28" y="228">G-03 · Repository and Trello setup</text>
+<text x="28" y="260">G-04 · Core user and property features</text>
+<text x="28" y="292">G-05 · Property search and detail design</text>
+<text x="28" y="324">G-06 · Sprint 1 review and retrospective</text>
+<text x="28" y="356">G-07 · Rental application and approval</text>
+<text x="28" y="388">G-08 · Agreement, payment, maintenance design</text>
+<text x="28" y="420">G-09 · Admin functions and tests</text>
+<text x="28" y="452">G-10 · Sprint 2 review and retrospective</text>
+<text x="28" y="484">G-11 · Final documentation / deployment plan</text>
+<text x="28" y="516">G-12 · Final report review and submission</text>
+</g>
+<g opacity="0.95">
+<rect x="330" y="118" width="32" height="18" rx="4" fill="#64748b"/><rect x="346" y="150" width="48" height="18" rx="4" fill="#64748b"/><rect x="378" y="182" width="48" height="18" rx="4" fill="#64748b"/><rect x="362" y="214" width="48" height="18" rx="4" fill="#64748b"/>
+<rect x="442" y="246" width="224" height="18" rx="4" fill="#2563eb"/><rect x="442" y="278" width="224" height="18" rx="4" fill="#2563eb"/><rect x="650" y="310" width="32" height="18" rx="4" fill="#2563eb"/>
+<rect x="666" y="342" width="224" height="18" rx="4" fill="#0f766e"/><rect x="666" y="374" width="224" height="18" rx="4" fill="#0f766e"/><rect x="666" y="406" width="224" height="18" rx="4" fill="#0f766e"/><rect x="858" y="438" width="32" height="18" rx="4" fill="#0f766e"/>
+<rect x="890" y="470" width="64" height="18" rx="4" fill="#a16207"/><rect x="954" y="502" width="48" height="18" rx="4" fill="#a16207"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="10" fill="#334155">
+<text x="935" y="132">All</text><text x="935" y="164">Pema</text><text x="935" y="196">Pema / Bhudev</text><text x="935" y="228">Abhinash / Pema</text><text x="935" y="260">All</text><text x="935" y="292">Bhudev / Abhinash</text><text x="935" y="324">All</text><text x="935" y="356">All</text><text x="935" y="388">Bhudev / Abhinash</text><text x="935" y="420">Pema / Abhinash</text><text x="935" y="452">All</text><text x="935" y="484">All</text><text x="935" y="516">All</text>
+</g>
+<g font-family="Arial,sans-serif" font-size="10" fill="#475569">
+<rect x="28" y="558" width="12" height="12" rx="2" fill="#64748b"/><text x="46" y="568">Pre-Sprint</text>
+<rect x="140" y="558" width="12" height="12" rx="2" fill="#2563eb"/><text x="158" y="568">SP-1</text>
+<rect x="220" y="558" width="12" height="12" rx="2" fill="#0f766e"/><text x="238" y="568">SP-2</text>
+<rect x="300" y="558" width="12" height="12" rx="2" fill="#a16207"/><text x="318" y="568">Post-Sprint</text>
+<text x="440" y="568">All dates are simulated planning dates, not actual meeting or implementation evidence.</text>
+</g>
+</svg>
