@@ -12,7 +12,7 @@
 - `test-summary.csv`: 31 Pass (Simulated), 1 Fail (Simulated), and 0 pending.
 - `questionnaire.md`: published questionnaire link and administration record.
 - `questionnaire-analysis.md`: aggregated findings from the supplied response export.
-- `feature-design.md`: proposed feature behaviour, questionnaire findings, traceability, and maintenance decision RG-01.
+- `feature-design.md`: proposed feature behaviour, questionnaire findings, and traceability.
 - `maintenance-runbook.md`: planned maintenance procedure for a future system; it is not an executed operational procedure.
 - `version-history.md`: document version record.
 - `report-section-13-update.md`: report-ready testing section draft for the final report stage.
@@ -32,7 +32,7 @@ A paper-based walkthrough is recorded for all 32 cases: **31 Pass (Simulated)** 
 
 The cases cover Unit, Integration, System, and UAT levels. No working build, test environment, runtime logs, or application screenshots were supplied. Do not present these outcomes as actual software testing.
 
-## Maintenance decision RG-01
+## Maintenance workflow
 
 For T-11 / FR-11, the tenant must provide a description before submitting the request. The request is linked to a property, starts with Open status, and can be updated by the owner to In Progress and Resolved. TC-T-11-03 covers a missing description; TC-T-11-05 covers the status progression.
 
