@@ -45,7 +45,7 @@ The Pema and Bhudev cards corresponding to their assigned tasks (T-01, T-04, T-0
 
 ## Remaining Trello member-assignment item
 
-The Sprint 1 and Sprint 2 boards currently show only Pema as a board member. The card descriptions record the owners specified in Section 7.3, but Trello's actual card-member assignment fields are empty. Bhudev must be added to both boards using his own Trello account before his cards can be assigned to him. Do not assign another person's account or treat the description text as a real Trello member assignment. The assignment guide's card-detail screenshot requirement should be checked again after this is corrected.
+The Sprint 1 and Sprint 2 boards currently show only Pema as a board member. The card descriptions record the owners specified in Section 7.3, but Trello's actual card-member assignment fields are empty. Only Pema is currently a member of the Sprint 1 and Sprint 2 boards; Bhudev must be added using his own Trello account before his cards can be assigned. Do not assign another person's account or treat description text as a real Trello member assignment. A design checklist has been added to Pema's T-01 card and its three documentation checks are complete. The remaining card-detail evidence gap is the real priority label and card assignee; the existing board labels are unnamed and no suitable label-creation action is available through the connected Trello access. Capture the required card-detail screenshot after adding the proper label and assignee.
 
 ## Status and evidence integrity
 
