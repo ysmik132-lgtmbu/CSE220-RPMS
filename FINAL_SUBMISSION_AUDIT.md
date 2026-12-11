@@ -36,8 +36,8 @@ Abhinash's package covers T-05, T-06, T-10, and T-11:
 - Coverage across Unit, Integration, System, and UAT levels.
 - All 32 cases have paper-based simulated result notes and the execution-mode label `Simulated Walkthrough`.
 - 31 are marked `Pass (Simulated)`; TC-T-05-05 is marked `Fail (Simulated)`.
-- TC-T-11-05 covers submission without an initial description.
-- TC-T-11-03 covers a missing required issue category.
+- TC-T-11-03 covers submission without a description.
+- TC-T-11-05 covers the maintenance status transition from Open to In Progress to Resolved.
 - The test plan, CSV register, summary, feature design notes, questionnaire records, maintenance runbook, and report-ready Section 13 draft are included.
 
 The failed case is a hypothetical coursework outcome, not an observed application defect. The maintenance runbook is planned documentation, not an operation performed on a live system. Questionnaire responses are requirements input, not test execution results.
