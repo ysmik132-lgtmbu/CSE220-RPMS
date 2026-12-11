@@ -1,6 +1,6 @@
 # RPMS Design Diagrams
 
-Upload the four UML diagram PNG files into this folder:
+
 
 - Use Case Diagram
 - Class Diagram
