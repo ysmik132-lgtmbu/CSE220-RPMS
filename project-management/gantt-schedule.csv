@@ -1,14 +1,14 @@
-Schedule ID,Task,Phase,Planned Timing,Owner,Linked Sprint Task IDs
-G-00,Topic approval and team setup,Pre-Sprint,Week 1,All,
-G-01,Requirement gathering and stakeholder analysis,Pre-Sprint,Week 1,Pema,
-G-02,Backlog and initial requirements,Pre-Sprint,Week 1,"Pema; Bhudev",
-G-03,Repository and Trello setup,Pre-Sprint,Week 1,"Abhinash; Pema",
-G-04,Core user and property features,SP-1,Weeks 2–3,All,"T-01; T-02; T-03; T-04; T-05; T-06"
-G-05,Property search and detail design,SP-1,Weeks 2–3,"Bhudev; Abhinash","T-05; T-06"
-G-06,"Sprint 1 tests, review, retrospective",SP-1,End of Week 3,All,"T-01; T-02; T-03; T-04; T-05; T-06"
-G-07,Rental application and approval features,SP-2,Weeks 4–5,All,"T-07; T-08"
-G-08,"Agreement, payment, and maintenance design",SP-2,Weeks 4–5,"Bhudev; Abhinash","T-09; T-10; T-11"
-G-09,Admin functions and tests,SP-2,Weeks 4–5,"Pema; Abhinash","T-12"
-G-10,Sprint 2 review and retrospective,SP-2,End of Week 5,All,"T-07; T-08; T-09; T-10; T-11; T-12"
-G-11,Final documentation and deployment plan,Post-Sprint,Week 6,All,
-G-12,Final report review and submission,Post-Sprint,Week 6,All,
+Gantt ID,Task,Phase/Sprint,Planned Timing,Start Date,End Date,Duration (Days),Owner,Status,Linked Sprint Task IDs
+G-00,Topic approval and team setup,Pre-Sprint,Week 1,,,,All,Planned,
+G-01,Requirement gathering and stakeholder analysis,Pre-Sprint,Week 1,,,,Pema,Planned,
+G-02,Backlog and initial requirements,Pre-Sprint,Week 1,,,,"Pema; Bhudev",Planned,
+G-03,Repository and Trello setup,Pre-Sprint,Week 1,,,,"Abhinash; Pema",Planned,
+G-04,Core user and property features,SP-1,Weeks 2–3,,,,"All",Planned,"T-01; T-02; T-03; T-04; T-05; T-06"
+G-05,Property search and detail design,SP-1,Weeks 2–3,,,,"Bhudev; Abhinash",Planned,"T-05; T-06"
+G-06,"Sprint 1 tests, review, retrospective",SP-1,End of Week 3,,,,"All",Planned,"T-01; T-02; T-03; T-04; T-05; T-06"
+G-07,Rental application and approval features,SP-2,Weeks 4–5,,,,"All",Planned,"T-07; T-08"
+G-08,"Agreement, payment, and maintenance design",SP-2,Weeks 4–5,,,,"Bhudev; Abhinash",Planned,"T-09; T-10; T-11"
+G-09,Admin functions and tests,SP-2,Weeks 4–5,,,,"Pema; Abhinash",Planned,"T-12"
+G-10,Sprint 2 review and retrospective,SP-2,End of Week 5,,,,"All",Planned,"T-07; T-08; T-09; T-10; T-11; T-12"
+G-11,Final documentation and deployment plan,Post-Sprint,Week 6,,,,"All",Planned,
+G-12,Final report review and submission,Post-Sprint,Week 6,,,,"All",Planned,
