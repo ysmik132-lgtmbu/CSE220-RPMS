@@ -15,7 +15,7 @@ The board links and existing screenshot evidence are retained. This README updat
 
 - `product-backlog.md` and `product-backlog.csv`: 12 user stories, epics, priorities, acceptance criteria, and story points.
 - `sprint-tasks.md`, `sprint1-tasks.csv`, and `sprint2-tasks.csv`: task IDs T-01 to T-12, linked stories, sprint allocation, and owners.
-- `gantt-schedule.csv` and `gantt-chart.svg`: simulated six-week schedule and visual Gantt chart.
+- `gantt-schedule.csv` and `gantt-chart.svg`: simulated six-week schedule with G-00 to G-12 activities and T-01 to T-12 task rows, including sprint windows, owners, and story points.
 - `report-section-11-gantt.md`: report-ready draft for Section 11.
 - `report-sections-10-and-16.md`: report-ready drafts for version control and reflection.
 - `agile-ceremony-records.md`: simulated stand-up, review, and retrospective examples; these are not claims of real meetings.
