@@ -1,9 +1,9 @@
 # RPMS Testing Workspace
 
 **Document ID:** DOC-05-TC  
-**Version:** V-1.4  
+**Version:** V-1.5  
 **Owner:** Abhinash  
-**Status:** Test design and simulated walkthrough documented; real software execution not performed
+**Status:** Test design and paper-based simulated walkthrough documented; real software execution not performed
 
 ## Files
 
@@ -12,10 +12,10 @@
 - `test-summary.csv`: 31 Pass (Simulated), 1 Fail (Simulated), and 0 pending.
 - `questionnaire.md`: published questionnaire link and administration record.
 - `questionnaire-analysis.md`: aggregated findings from the supplied response export.
-- `feature-design.md`: design notes and open decisions.
-- `maintenance-runbook.md`: planned maintenance procedure for use only when a database exists.
+- `feature-design.md`: proposed feature behaviour, questionnaire findings, traceability, and resolved maintenance decision RG-01.
+- `maintenance-runbook.md`: planned maintenance procedure for a future system with an available database; it is not an executed operational procedure.
 - `version-history.md`: document version record.
-- `report-section-13-update.md`: report-ready testing section draft.
+- `report-section-13-update.md`: report-ready testing section draft for the final report stage.
 
 ## Traceability
 
@@ -29,3 +29,7 @@
 ## Simulated result note
 
 A paper-based walkthrough is recorded for all 32 cases: **31 Pass (Simulated)** and **1 Fail (Simulated)**. The failure is TC-T-05-05: the simulated outcome assumes an invalid rent range is accepted rather than rejected with validation feedback. This is a hypothetical coursework result, not an observed application defect. No working build, test environment, runtime logs, or application screenshots were supplied. Do not present these outcomes as actual software testing.
+
+## Abhinash contribution status
+
+The test design, test register, summary, feature notes, questionnaire records, and report-ready testing draft are documented on this branch. The contribution remains subject to the team's GitHub review and merge process. The final DOCX report is intentionally deferred until the end of the project.
