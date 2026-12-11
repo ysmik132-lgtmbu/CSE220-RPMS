@@ -31,7 +31,7 @@ The simulated failure is **TC-T-05-05**, which checks a minimum rent greater tha
 The published RPMS User Questionnaire is available at:
 https://docs.google.com/forms/d/e/1FAIpQLSfJZDUJ7qVbr4NTtevYLLhZpm790eX1nLUgL-ePyeHbVmxeNw/viewform?usp=header
 
-The supplied response export contains four rows: three target stakeholder responses and one general response. Findings are preliminary due to the small sample. Decision RG-01 makes the initial maintenance description optional while retaining authentication, a valid rental/property association, and a required issue category. FR-11, US-11, and the related test cases have been aligned with this decision.
+The supplied response export contains four rows: three target stakeholder responses and one general response. Findings are preliminary due to the small sample. The maintenance activity diagram requires a description before submission. The request is linked to a property, starts with Open status, and can be updated by the owner to In Progress and Resolved. FR-11, US-11, and the related test cases follow this diagram.
 
 ### 13.4 Execution Limitation
 
