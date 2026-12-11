@@ -51,7 +51,7 @@ The current planned distribution is Unit 9, Integration 8, System 8, and UAT 7. 
 
 The published questionnaire is linked in `questionnaire.md`. The supplied response export contains four response rows, of which three selected a target stakeholder role. Aggregated findings are recorded in `questionnaire-analysis.md`.
 
-Survey preferences are inputs for requirements review. They do not automatically override FR-05, FR-06, FR-10, or FR-11. The team must resolve the open decisions in the analysis before changing approved requirements or expected test results. In particular, the preference for allowing blank maintenance descriptions conflicts with the current FR-11 wording and negative test case.
+Survey preferences are inputs for requirements review. They do not automatically override requirements. The current simulated requirements decision RG-01 resolves the maintenance-description conflict for this draft: the initial description is optional, while authentication, a valid rental/property association, and an issue category are required. TC-T-11-05 is a positive test for submitting without an initial description; TC-T-11-03 is a negative test for omitting the required category. Other questionnaire preferences remain open for team review.
 
 ## 6. Test data and environment
 
