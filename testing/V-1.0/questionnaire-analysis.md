@@ -69,7 +69,7 @@ The optional free-text questions B8, C7, D7, and F4 contain no written responses
 | Expected response time (E7) | Within a week: 2; within 2–3 days: 1 |
 | View past requests (E8) | All 3 selected “Yes, only recent ones” |
 
-**Interpretation:** Respondents want to track request status and review recent requests. All three selected allowing a request without a description and asking for details later. This conflicted with the earlier FR-11 wording. For the current simulated requirements draft, the team decision is to make the initial description optional while requiring authentication, a valid rental/property association, and an issue category. The tenant can add or update the description later. This is recorded as decision RG-01 in requirements/V-1.0/requirements-gathering.md and reflected in FR-11, US-11, and TC-T-11-05. The decision remains subject to team/instructor review.
+**Interpretation:** Respondents want to track request status and review recent requests. All three selected allowing a request without a description and asking for details later. This preference conflicts with D-ACT-02, which requires the tenant to enter a description before submission. The written requirement and test design follow the current diagram; the questionnaire result remains recorded as stakeholder feedback.
 
 ## 3. General security and usability findings
 
@@ -93,7 +93,7 @@ These scores are descriptive only. The small sample does not support broad concl
 | Q-03 | Failed property image | Feature design proposes placeholder; 2 of 3 prefer an error message | Consider displaying a placeholder with a short error notice; confirm with team. |
 | Q-04 | Missing optional property details | Responses split 2 “Not provided” vs 1 hide | Agree the display rule. |
 | Q-05 | Payment history ordering | 2 prefer oldest first; 1 grouped by month/year | Confirm whether ordering is in scope and add an acceptance criterion if approved. |
-| Q-06 | Blank maintenance description | All 3 target respondents prefer adding details later. | Resolved for the current simulated requirements draft: description optional initially; valid tenant, rental/property association, and issue category remain required. Applied to FR-11, US-11, and TC-T-11-05; see RG-01. |
+| Q-06 | Blank maintenance description | All 3 target respondents prefer adding details later. | The current diagram requires a description before submission. The written requirement follows D-ACT-02; the questionnaire preference remains recorded as feedback. |
 | Q-07 | Recent maintenance requests | All 3 prefer seeing only recent requests | Define “recent” if this becomes a requirement. |
 
 ## 5. Traceability to the test package
@@ -103,7 +103,7 @@ These scores are descriptive only. The small sample does not support broad concl
 - T-10 findings inform payment-history display, ordering, authentication, and privacy.
 - T-11 findings inform request categories, status tracking, history visibility, and description validation.
 
-The 32 test cases remain design artifacts. A separate paper-based simulated walkthrough records 31 Pass (Simulated) and 1 Fail (Simulated), with TC-T-05-05 as the assumed failure. These are not observed application results. TC-T-11-05 positively checks submission without an initial description, while TC-T-11-03 negatively checks omission of the required issue category. No working RPMS build or test environment was supplied, so no actual software execution or real Pass/Fail result is claimed.
+The 32 test cases remain design artifacts. A separate paper-based simulated walkthrough records 31 Pass (Simulated) and 1 Fail (Simulated), with TC-T-05-05 as the assumed failure. These are not observed application results. TC-T-11-03 checks submission without a description, while TC-T-11-05 checks the status progression shown in D-ACT-02. No working RPMS build or test environment was supplied, so no actual software execution or real Pass/Fail result is claimed.
 
 ## 6. Limitations
 
