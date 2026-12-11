@@ -3,9 +3,10 @@
 **Audit date:** 11 December 2026  
 **Repository reviewed:** https://github.com/ysmik132-lgtmbu/CSE220-RPMS  
 **Default branch:** main  
+**Working branch for latest Abhinash updates:** Abhinash-Testing-Update  
 **Purpose:** Track remaining project actions against the RPMS report and CSE 220 assignment guide.
 
-This is a working checklist. It distinguishes completed documentation updates from work intentionally deferred until final report preparation.
+This is a working checklist. It distinguishes completed repository documentation from work intentionally deferred until final report preparation and GitHub review.
 
 ## 1. Current project decisions
 
@@ -35,11 +36,13 @@ The supplied export contained four rows: three target stakeholder roles and one 
 Abhinash's package covers assigned tasks T-05, T-06, T-10, and T-11:
 - 32 cases total.
 - Eight cases per ticket: four positive and four negative.
-- All four testing levels represented: Unit, Integration, System, and UAT.
-- All 32 cases have simulated result notes and the execution mode `Simulated Walkthrough`.
-- 31 are marked `Pass (Simulated)` and one, TC-T-05-05, is marked `Fail (Simulated)`; these are paper-based coursework outcomes, not actual software test results.
-- TC-T-11-05 is a positive case for submitting without an initial description.
-- TC-T-11-03 is a negative case for submitting without the required issue category.
+- Coverage across Unit, Integration, System, and UAT levels.
+- All 32 cases have paper-based simulated result notes and the execution-mode label `Simulated Walkthrough`.
+- 31 are marked `Pass (Simulated)` and one, TC-T-05-05, is marked `Fail (Simulated)`.
+- TC-T-11-05 is the positive case for submission without an initial description.
+- TC-T-11-03 is the negative case for a missing required issue category.
+- The test plan, CSV register, summary, feature design notes, questionnaire administration/analysis, and report-ready Section 13 draft are included.
+- A planned maintenance runbook is included for future use; it does not describe an operation performed on a live system.
 
 Questionnaire responses are requirements input, not test execution results. No real application execution, build, runtime logs, or software pass rate is claimed.
 
@@ -49,22 +52,22 @@ Questionnaire responses are requirements input, not test execution results. No r
 - PR #2 (Pema project-management contribution): merged.
 - PR #3 (Pema follow-up project-management changes): merged.
 - PR #5 (Bhudev requirements and UML exports): merged.
-- PR #7 (Abhinash testing package and requirements updates): open and awaiting review/merge.
+- PR #7 (Abhinash testing package and requirements updates): open; latest documentation updates are committed to its existing head branch and await review/merge.
 
-Do not claim PR #7 is merged until GitHub confirms it.
+Do not claim PR #7 is merged until GitHub confirms it. No new pull request is required for the latest Abhinash updates because the existing PR tracks its head branch.
 
 ## 5. Remaining actions
 
 ### Abhinash
-- Keep the test cases, test summary, feature design notes, and questionnaire analysis aligned with FR-11/US-11.
-- Keep the simulated status labels visible if the results are used in the report.
-- Review PR #7 after the final updates.
+- Documentation package is complete for the assigned T-05, T-06, T-10, and T-11 scope.
+- Check the updated files on PR #7 and respond to any review comments.
+- No additional test cases or questionnaire work are currently identified as necessary.
 
 ### Whole team
 - Review and approve the simulated requirements decision RG-01.
-- Finish any remaining repository updates.
+- Review and merge PR #7 through the normal GitHub process.
 - Update the final DOCX report at the end, including the approved requirements, stakeholder analysis, questionnaire findings, simulated testing summary, and version history.
-- Complete the final formatting, references, names, and submission checks at that stage.
+- Complete final formatting, references, names, and submission checks at that stage.
 
 ## 6. Simulation and evidence integrity
 
