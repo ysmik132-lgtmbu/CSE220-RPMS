@@ -103,7 +103,7 @@ These scores are descriptive only. The small sample does not support broad concl
 - T-10 findings inform payment-history display, ordering, authentication, and privacy.
 - T-11 findings inform request categories, status tracking, history visibility, and description validation.
 
-The 32 planned test cases remain design artifacts. TC-T-11-05 now positively checks submission without an initial description, while TC-T-11-03 negatively checks omission of the required issue category. All execution statuses remain **Not Executed** because no working RPMS build or test environment was supplied. This analysis does not create Pass/Fail results.
+The 32 test cases remain design artifacts. A separate paper-based simulated walkthrough records 31 Pass (Simulated) and 1 Fail (Simulated), with TC-T-05-05 as the assumed failure. These are not observed application results. TC-T-11-05 positively checks submission without an initial description, while TC-T-11-03 negatively checks omission of the required issue category. No working RPMS build or test environment was supplied, so no actual software execution or real Pass/Fail result is claimed.
 
 ## 6. Limitations
 
