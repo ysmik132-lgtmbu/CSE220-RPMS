@@ -14,7 +14,7 @@ This folder contains Abhinash's testing deliverables for the Rental Property Man
 - `test-summary.csv`: planned counts by testing level. All 32 remain Not Executed.
 - `questionnaire.md`: published questionnaire link and administration record.
 - `questionnaire-analysis.md`: aggregated findings from the supplied response export; three target stakeholder responses and one general/out-of-scope response.
-- `../requirements/V-1.0/stakeholder-analysis.md` and `../requirements/V-1.0/requirements-gathering.md`: simulated stakeholder analysis and requirements-gathering record based on the questionnaire.
+- `../../requirements/V-1.0/stakeholder-analysis.md` and `../../requirements/V-1.0/requirements-gathering.md`: simulated stakeholder analysis and requirements-gathering record based on the questionnaire.
 - `feature-design.md`: design notes updated with questionnaire feedback and open decisions.
 - `maintenance-runbook.md`: planned MNT-01 backup and verification procedure, to be used only when a database exists.
 - `version-history.md`: document version record.
