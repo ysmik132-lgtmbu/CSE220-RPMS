@@ -18,7 +18,7 @@ This is a repository review checklist. It does not claim that missing artifacts 
 | Editable UML sources | No editable `.drawio` files were found in the main tree. | Bhudev should add original editable Draw.io sources. Do not recreate them by guessing from PNGs. |
 | Project backlog and sprint planning | Backlog, sprint task CSVs, Gantt files, ceremony examples, and board links are present. | Confirm actual Trello card membership/assignees and required screenshot evidence. Keep simulated ceremony and Gantt content labelled simulated. |
 | Trello screenshots | Five screenshot image files were found in the current main tree's `project-management/trello ss/` folder. | Correct the index count and check whether the guide's required card-detail screenshot visibly includes story points, priority, assignee, and checklist. |
-| Testing | The original Abhinash branch contains the test package but is 136 commits behind and diverged from main. | Use a clean branch based on current main for the testing contribution. |
+| Testing | The original Abhinash branch contains the test package but is 136 commits behind and diverged from main. | A clean branch, `Abhinash-Testing-Update`, has been created from current main and submitted as [PR #7](https://github.com/ysmik132-lgtmbu/CSE220-RPMS/pull/7); it is awaiting review/merge. |
 | Test coverage | The test package contains 32 cases for T-05, T-06, T-10, and T-11: four positive and four negative per ticket, covering all four testing levels. | Confirm the team agrees these are the selected tickets; the rest of the project requirements need their own coverage if the instructor expects all tickets. |
 | Test execution | No working RPMS application or test environment is present in the repository. | Keep software execution as Not Executed. Any paper exercise must be called a simulated walkthrough, not actual execution. |
 | Final report | The project report is a separate DOCX artifact, not stored in this repository tree. | Insert the approved updated Section 13 and synchronize the report's version-control, references, appendices, and final checklist. |
@@ -35,7 +35,7 @@ The sample is small. The analysis identifies open requirement decisions, includi
 - PR #2 (Pema project-management contribution) is merged.
 - PR #3 (Pema follow-up project-management changes) is merged.
 - PR #5 (Bhudev requirements and UML exports) is merged.
-- The original `Abhinash` branch is 136 commits behind `main` and has diverged. A clean update branch should be used to avoid overwriting the more recent main history.
+- The original `Abhinash` branch was 136 commits behind `main` and had diverged. A clean update branch, `Abhinash-Testing-Update`, was created from current main; [PR #7](https://github.com/ysmik132-lgtmbu/CSE220-RPMS/pull/7) is open and awaiting review/merge.
 
 Update this section only when a pull request is actually opened or merged. Do not claim a reviewer or merge unless GitHub records it.
 
