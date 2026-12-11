@@ -1,0 +1,7 @@
+"Task ID","Linked Story","Task","Priority","Sprint","Owner","Status"
+"T-01","US-01","Design registration form and required fields","High","SP-1","Pema","To Do"
+"T-02","US-02","Define login and role access flow","High","SP-1","Bhudev","To Do"
+"T-03","US-03","Design property listing form and data fields","High","SP-1","Bhudev","To Do"
+"T-04","US-04","Define listing update and removal rules","Medium","SP-1","Pema","To Do"
+"T-05","US-05","Design property search and filter function","High","SP-1","Abhinash","To Do"
+"T-06","US-06","Prepare property detail view","High","SP-1","Abhinash","To Do"

@@ -1,0 +1,7 @@
+"Task ID","Linked Story","Task","Priority","Sprint","Owner","Status"
+"T-07","US-07","Design rental application workflow","High","SP-2","Bhudev","To Do"
+"T-08","US-08","Define owner application decision process","High","SP-2","Pema","To Do"
+"T-09","US-09","Prepare rental agreement data fields","Medium","SP-2","Bhudev","To Do"
+"T-10","US-10","Design payment history view","Medium","SP-2","Abhinash","To Do"
+"T-11","US-11","Design maintenance request form and status","Medium","SP-2","Abhinash","To Do"
+"T-12","US-12","Define administrator user and listing controls","Medium","SP-2","Pema","To Do"
