@@ -28,7 +28,7 @@ The optional free-text questions B8, C7, D7, and F4 contain no written responses
 | Invalid rent input (B6) | Refuse invalid characters: 2; show explanatory message: 1 |
 | Exact filter matching (B7) | All 3 rated importance 4/5 |
 
-**Interpretation:** Respondents showed interest in rent and location filtering, typed rent limits, helpful alternatives when no result is found, and accurate matching. The preference for automatically swapping rent limits was selected by two respondents, while one preferred a warning. The location-only answer is potentially ambiguous: the form offers “only the cheapest properties,” but the functional requirement FR-05 states search by location and price range. The team should clarify whether location-only search should show all listings or sort/filter to the cheapest listings before changing the requirement.
+**Interpretation:** Respondents showed interest in rent and location filtering, typed rent limits, helpful alternatives when no result is found, and accurate matching. The preference for automatically swapping rent limits was selected by two respondents, while one preferred a warning. The location-only answer is potentially ambiguous: the form offers “only the cheapest properties,” but the current FR-05 includes location, property type, and price range, matching D-ACT-01. The team should clarify whether location-only search should show all listings or sort/filter to the cheapest listings before changing the requirement.
 
 ### T-06 — Property Details Page (FR-06 / US-06)
 
@@ -88,7 +88,7 @@ These scores are descriptive only. The small sample does not support broad concl
 
 | ID | Issue to review | Current report / test position | Suggested next action |
 |---|---|---|---|
-| Q-01 | Location-only search result behaviour | FR-05 names location and price range; B2 responses all selected “cheapest properties” | Clarify the intended behaviour and update acceptance criteria only after team approval. |
+| Q-01 | Location-only search result behaviour | FR-05 names location, property type, and price range; B2 responses all selected “cheapest properties” | Clarify the intended behaviour and update acceptance criteria only after team approval. |
 | Q-02 | Invalid minimum/maximum rent | Current test expects validation warning; 2 of 3 prefer automatic swapping | Agree one consistent rule, then update feature design and tests. |
 | Q-03 | Failed property image | Feature design proposes placeholder; 2 of 3 prefer an error message | Consider displaying a placeholder with a short error notice; confirm with team. |
 | Q-04 | Missing optional property details | Responses split 2 “Not provided” vs 1 hide | Agree the display rule. |
