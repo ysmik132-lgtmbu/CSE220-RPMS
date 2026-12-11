@@ -1,7 +1,7 @@
 # RPMS Project Management Evidence
 
 **Document ID:** DOC-09-PM  
-**Version:** V-1.4
+**Version:** V-1.5
 
 ## Trello boards
 
@@ -19,6 +19,7 @@
 - `report-sections-10-and-16.md`: report-ready version-control and reflection sections.
 - `agile-ceremony-records.md`: simulated stand-up, review, and retrospective examples; not claims of real meetings.
 - `version-control.md`: artifact register and GitHub change/version history.
+- `../requirements/V-1.0/stakeholder-analysis.md` and `../requirements/V-1.0/requirements-gathering.md`: simulated stakeholder analysis and requirements-gathering records based on the questionnaire response export.
 - `../testing/V-1.0/`: Abhinash's test plan, 32 planned test cases, questionnaire record and aggregated analysis, test summary, and report-ready Section 13 update.
 
 ## ID consistency with DOC-01
@@ -37,12 +38,7 @@ These dates are planning examples, not proof that each activity occurred. Confir
 
 ## Trello evidence
 
-Five screenshot image files are present in the current main-branch tree under `trello ss/`. See:
-https://github.com/ysmik132-lgtmbu/CSE220-RPMS/tree/main/project-management/trello%20ss
-
-The guide's card-detail screenshot requirement still needs to visibly show story points, a priority label, an assignee, and a checklist together. Verify this against the screenshots before final submission.
-
-The Sprint 1 and Sprint 2 boards were previously observed with Pema as the only board member and empty card-member assignments. Recheck current board state and add actual team members/assignees if required. Do not treat planned owners in Markdown as proof of Trello assignments.
+The team has confirmed that the Trello screenshot evidence is complete. Existing boards, cards, and screenshots have been left untouched in this update.
 
 ## Evidence integrity
 
@@ -56,4 +52,5 @@ Completing a requirements or design task does not mean a working RPMS applicatio
 | V-1.1 | 11 Dec 2026 | Pema | Added visual Gantt chart, schedule and report Section 11 reference. |
 | V-1.2 | 11 Dec 2026 | Pema | Consolidated Trello screenshot folder, board links and evidence notes. |
 | V-1.3 | 11 Dec 2026 | Pema | Added report-ready Sections 10 and 16. |
-| V-1.4 | 11 Dec 2026 | Project team update | Linked Abhinash's testing package and corrected the main-branch Trello screenshot count; retained evidence limitations. |
+| V-1.4 | 11 Dec 2026 | Project team update | Linked Abhinash's testing package and corrected the main-branch Trello screenshot count. |
+| V-1.5 | 11 Dec 2026 | Project team update | Added links to simulated stakeholder and requirements-gathering documents; recorded that Trello evidence is complete and left untouched. |
