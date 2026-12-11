@@ -48,27 +48,20 @@ The optional open-response questions did not contain written comments in the sup
 | Search behaviour | Two preferred automatically swapping minimum and maximum rent values; two preferred nearby/similar suggestions when there were no matches. | Record these as preferences for team review. They do not change FR-05 until approved. |
 | Property details | Respondents valued property information, and preferences differed on photo failure and missing optional fields. | Keep description, location, rent, photos, and availability in FR-06. Document a clear fallback for missing images and details. |
 | Payment history | All three rated privacy of their own payment records 4/5. Two preferred login redirection for unauthenticated access. | Keep tenant-specific access control in FR-10 and its acceptance criteria. |
-| Maintenance | All three preferred allowing a request to be submitted without an initial description and adding details later. All three wanted to view recent requests and track status. | Update FR-11 and US-11 so a logged-in tenant can submit a request with a valid rental association and issue category, then add or update the description later. |
+| Maintenance | All three preferred allowing a request to be submitted without an initial description and adding details later. All three wanted to view recent requests and track status. | The questionnaire preference is recorded, while FR-11 and US-11 follow D-ACT-02: a description is required before submission and the request status is tracked. |
 | General usability | Clear navigation received an average rating of 4/5; clear error messages received an average of 3.3/5. | Keep the interface simple and provide understandable validation and error messages. |
 
 ## 5. Requirements decisions recorded for this version
 
-### Decision RG-01 — Maintenance description is optional at initial submission
+### Diagram alignment — Maintenance request description and status
 
-**Issue:** The earlier FR-11 and US-11 wording required a description when a maintenance request was submitted. All three target stakeholder responses to questionnaire item E5 preferred allowing the request first and asking for details later.
+**Stakeholder finding:** All three target stakeholder responses to questionnaire item E5 preferred allowing a request to be submitted without an initial description and asking for details later.
 
-**Simulated project decision:** For this requirements version, the initial description is optional. A maintenance request must still:
-1. Be submitted by an authenticated tenant.
-2. Be linked to a valid rental/property associated with that tenant.
-3. Include a selected issue category.
-4. Receive a trackable initial status.
-5. Allow the tenant to add or update the description later.
+**Current diagram behaviour:** D-ACT-02 shows the tenant entering an issue description and returning to the form when no description is provided. The request is then saved with Open status. The owner reviews it, changes the status to In Progress, performs the maintenance work, and changes the status to Resolved. The class diagram associates MaintenanceRequest with Property and does not show an issue-category attribute.
 
-**Updated artifacts:** FR-11, US-11, acceptance criteria, feature design notes, and test case TC-T-11-05.
+**Written requirement alignment:** FR-11 and US-11 therefore require a description at submission, associate the request with a property, and use the statuses shown in D-ACT-02. The stakeholder preference remains recorded as feedback, but it is not the behaviour represented by the current diagrams.
 
-**Reason:** This balances the stakeholder preference for quick reporting with the need to identify which property and issue the request concerns.
-
-**Status:** Applied in the V-1.1 requirements draft for team review. This is a coursework simulation decision, not evidence of a production system change.
+**Status:** The written requirement and test design are aligned to the existing diagrams. No diagram changes are made.
 
 ### Other findings retained for review
 
@@ -85,7 +78,7 @@ The optional open-response questions did not contain written comments in the sup
 | Search by location and price range | FR-05 | US-05 | TC-T-05-01 to TC-T-05-08 |
 | Display property information and images | FR-06 | US-06 | TC-T-06-01 to TC-T-06-08 |
 | Protect tenant payment history | FR-10 | US-10 | TC-T-10-01 to TC-T-10-08 |
-| Allow initial maintenance request without description, with valid category and property association | FR-11 | US-11 | TC-T-11-01 to TC-T-11-08 |
+| Submit maintenance request with description and property association | FR-11 | US-11 | TC-T-11-01 to TC-T-11-08 |
 
 ## 7. Limitations
 
