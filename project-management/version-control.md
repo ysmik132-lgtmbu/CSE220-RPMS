@@ -10,11 +10,11 @@
 
 | Artifact | Artifact ID | Current version | Location / evidence | Status |
 |---|---|---:|---|---|
-| Functional Requirements | DOC-02-FR | V-1.1 | `requirements/V-1.0/functional-requirements.md` and CSV | FR-01–FR-12; FR-11 aligned with decision RG-01 |
+| Functional Requirements | DOC-02-FR | V-1.1 | `requirements/V-1.0/functional-requirements.md` and CSV | FR-01–FR-12; FR-11 follows the maintenance workflow in the current diagrams |
 | Non-Functional Requirements | DOC-03-NFR | V-1.0 | `requirements/V-1.0/non-functional-requirements.md` and CSV | NFR-01–NFR-08 documented |
 | UML Design | DOC-04-DSGN | V-1.0 | `design/` | Seven PNG exports present; editable source files are not required for this submission |
 | Stakeholder Analysis | DOC-02-SA | V-1.0 | `requirements/V-1.0/stakeholder-analysis.md` | Simulated analysis based on supplied questionnaire responses |
-| Requirements Gathering | DOC-02-RG | V-1.0 | `requirements/V-1.0/requirements-gathering.md` | Simulated record based on supplied questionnaire export; includes decision RG-01 |
+| Requirements Gathering | DOC-02-RG | V-1.0 | `requirements/V-1.0/requirements-gathering.md` | Simulated record based on supplied questionnaire export |
 | Product Backlog and Sprint Plans | DOC-09-PM | V-1.1 | `project-management/` | 12 user stories; US-11 aligned with FR-11 |
 | Agile Ceremony Records | DOC-07-AC | V-1.1 | `project-management/agile-ceremony-records.md` | Simulated examples, not actual meeting evidence |
 | Gantt Schedule | DOC-09-GANTT | V-1.1 | `project-management/gantt-schedule.csv`, `gantt-chart.svg` | Simulated schedule |
@@ -61,7 +61,7 @@ PR #7's GitHub author is `ysmik132-lgtmbu`; the PR description identifies the te
 |---|---|---|---|---|---|
 | V-1.0 | 11 Dec 2026 | Abhinash | Pending | Initial test plan and test cases. | Superseded |
 | V-1.1 | 11 Dec 2026 | Project team update | Pending review | Added published questionnaire link and response analysis; documented initial requirement conflict. | Superseded |
-| V-1.2 | 11 Dec 2026 | Project team update | Pending review | Added stakeholder/requirements-gathering references and applied RG-01 consistently to FR-11, US-11, and T-11 tests. | Superseded |
+| V-1.2 | 11 Dec 2026 | Project team update | Pending review | Added stakeholder/requirements-gathering references and aligned FR-11, US-11, and T-11 tests with the maintenance-description rule. | Superseded |
 | V-1.5 | 11 Dec 2026 | Abhinash / project team updates | Pending review | Current test plan covering 32 simulated walkthrough cases across T-05, T-06, T-10, and T-11; 31 Pass (Simulated), 1 Fail (Simulated), 0 pending. | Current draft |
 
 ### DOC-08-VC — Version Control Record
