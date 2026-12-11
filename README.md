@@ -24,7 +24,7 @@ This repository contains the group's requirements, design diagrams, project-mana
 ## Important project decisions
 
 - The UML diagrams are supplied as PNG exports. Editable UML source files are not required for this submission.
-- Maintenance decision **RG-01** is reflected in FR-11, US-11, the feature notes, and the test cases. An initial maintenance description is optional; the tenant, rental/property association, and issue category are not required.
+- Maintenance decision **RG-01** is reflected in FR-11, US-11, the feature notes, and the test cases. An initial maintenance description is optional; the tenant, rental/property association, and issue category stays required required.
 - The final DOCX report will be updated after the repository documentation is finalized.
 - Existing Trello boards and screenshot evidence are retained without changes.
 
