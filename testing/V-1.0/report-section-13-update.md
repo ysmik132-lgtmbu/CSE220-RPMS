@@ -1,50 +1,38 @@
 # Report-Ready Update — Section 13: Testing Strategy and Test Cases
 
 **Document:** DOC-01 RPMS Project Report  
-**Related artifact:** DOC-05-TC V-1.3  
+**Related artifact:** DOC-05-TC V-1.4  
 **Status:** Draft text for insertion after team review
 
 ## 13. Testing Strategy and Test Cases
 
-Testing is described at four levels: unit, integration, system, and user acceptance testing. Test cases include positive and negative scenarios and use unique IDs linked to functional requirements and user stories.
+Testing is planned at four levels: unit, integration, system, and user acceptance testing. The Abhinash test register contains 32 cases for T-05, T-06, T-10, and T-11, with four positive and four negative cases per task.
 
 ### 13.1 Testing Levels
 
-The Abhinash test register includes all four testing levels.
+The test register includes Unit (9), Integration (8), System (8), and UAT (7) cases.
 
-### 13.2 Test Cases
+### 13.2 Simulated Test Results
 
-The initial report table contained 20 examples. The expanded Abhinash test register contains **32 cases** for the four tasks assigned to Abhinash:
+A paper-based simulated walkthrough was recorded for all 32 cases. The summary is:
 
-| Task | Requirement / Story | Positive | Negative | Total |
-|---|---|---:|---:|---:|
-| T-05 — Property Search and Filters | FR-05 / US-05 | 4 | 4 | 8 |
-| T-06 — Property Detail View | FR-06 / US-06 | 4 | 4 | 8 |
-| T-10 — Rent Payment History | FR-10 / US-10 | 4 | 4 | 8 |
-| T-11 — Maintenance Requests | FR-11 / US-11 | 4 | 4 | 8 |
-| **Total** | | **16** | **16** | **32** |
+| Testing level | Cases | Pass (Simulated) | Fail (Simulated) |
+|---|---:|---:|---:|
+| Unit | 9 | 8 | 1 |
+| Integration | 8 | 8 | 0 |
+| System | 8 | 8 | 0 |
+| User acceptance testing | 7 | 7 | 0 |
+| **Total** | **32** | **31** | **1** |
 
-The full test inputs, preconditions, expected results, simulated result notes, test types, testing levels, and execution-mode fields are in `testing/V-1.0/test-cases.csv`.
+The simulated failure is **TC-T-05-05**, which checks a minimum rent greater than the maximum rent. The assumed result is that the invalid range is accepted and an empty result is shown instead of validation feedback. This illustrates a possible validation issue in the simulated project scenario.
 
-### 13.3 Questionnaire Input to Requirements Review
+### 13.3 Questionnaire Input and Requirements Decision
 
 The published RPMS User Questionnaire is available at:
 https://docs.google.com/forms/d/e/1FAIpQLSfJZDUJ7qVbr4NTtevYLLhZpm790eX1nLUgL-ePyeHbVmxeNw/viewform?usp=header
 
-The response export supplied to the team contains four response rows. Three respondents selected a target stakeholder role (one rental seeker, one current tenant, and one property owner/landlord). One general response selected “just checking what this is” and is excluded from the primary stakeholder preference counts.
+The supplied response export contains four rows: three target stakeholder responses and one general response. Findings are preliminary due to the small sample. Decision RG-01 makes the initial maintenance description optional while retaining authentication, a valid rental/property association, and a required issue category. FR-11, US-11, and the related test cases have been aligned with this decision.
 
-The questionnaire findings are preliminary because the target sample is small. They highlighted preferences for typed rent limits, accurate search results, private payment records, maintenance request status, and login before accessing payment or maintenance records. A notable finding concerned maintenance requests: all three target respondents preferred allowing a request to be submitted without an initial description. For this simulated requirements draft, decision RG-01 makes the initial description optional while retaining authentication, a valid rental/property association, and a required issue category. FR-11, US-11, and the test cases have been aligned with this decision. It remains subject to team/instructor review.
+### 13.4 Execution Limitation
 
-See `requirements/V-1.0/stakeholder-analysis.md` and `requirements/V-1.0/requirements-gathering.md` for the simulated stakeholder and elicitation records, and `testing/V-1.0/questionnaire-analysis.md` for detailed aggregated findings. Questionnaire responses are requirements input; they are not software test results.
-
-### 13.4 Test Execution Summary
-
-| Testing level | Planned cases | Pass (Simulated) | Fail (Simulated) | Pending / Not Executed |
-|---|---:|---:|---:|---:|
-| Unit | 9 | 9 | 0 | 0 |
-| Integration | 8 | 8 | 0 | 0 |
-| System | 8 | 8 | 0 | 0 |
-| User acceptance testing | 7 | 7 | 0 | 0 |
-| **Total** | **32** | **32** | **0** | **0** |
-
-**Execution note:** A paper-based simulated walkthrough was recorded for all 32 scenarios on 11 December 2026. All 32 are marked **Pass (Simulated)** because the coursework model assumes the expected outcome for each documented scenario. No working RPMS build or test environment was available, so these are not actual software execution results and do not prove that an application has been implemented or passed testing. The test register labels every result and execution mode accordingly.
+These are paper-based simulated outcomes, not results observed from a working application. No working RPMS build, test environment, runtime logs, or application screenshots were supplied. The simulated failure is not a confirmed software defect. Actual software execution is required before reporting real pass/fail results.
