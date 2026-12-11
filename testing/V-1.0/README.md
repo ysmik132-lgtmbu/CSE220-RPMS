@@ -14,6 +14,7 @@ This folder contains Abhinash's testing deliverables for the Rental Property Man
 - `test-summary.csv`: planned counts by testing level. All 32 remain Not Executed.
 - `questionnaire.md`: published questionnaire link and administration record.
 - `questionnaire-analysis.md`: aggregated findings from the supplied response export; three target stakeholder responses and one general/out-of-scope response.
+- `../requirements/V-1.0/stakeholder-analysis.md` and `../requirements/V-1.0/requirements-gathering.md`: simulated stakeholder analysis and requirements-gathering record based on the questionnaire.
 - `feature-design.md`: design notes updated with questionnaire feedback and open decisions.
 - `maintenance-runbook.md`: planned MNT-01 backup and verification procedure, to be used only when a database exists.
 - `version-history.md`: document version record.
@@ -32,4 +33,4 @@ This folder contains Abhinash's testing deliverables for the Rental Property Man
 
 The 32 rows are designed test scenarios. They are not evidence that RPMS has been implemented or that the software has passed testing. All statuses remain **Not Executed** because no working build or test environment was supplied. A paper-based simulation must be labelled Simulated Walkthrough and must not be reported as actual execution.
 
-Questionnaire responses are requirements input, not test results. The team must approve any change to requirements before updating expected test behaviour.
+Questionnaire responses are requirements input, not test results. The current simulated draft applies decision RG-01 to FR-11/US-11 and the maintenance test cases; team/instructor review is still required.
