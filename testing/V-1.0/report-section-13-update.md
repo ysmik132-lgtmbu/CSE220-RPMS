@@ -33,9 +33,9 @@ https://docs.google.com/forms/d/e/1FAIpQLSfJZDUJ7qVbr4NTtevYLLhZpm790eX1nLUgL-eP
 
 The response export supplied to the team contains four response rows. Three respondents selected a target stakeholder role (one rental seeker, one current tenant, and one property owner/landlord). One general response selected “just checking what this is” and is excluded from the primary stakeholder preference counts.
 
-The questionnaire findings are preliminary because the target sample is small. They highlighted preferences for typed rent limits, accurate search results, private payment records, maintenance request status, and login before accessing payment or maintenance records. A notable conflict requires team review: all three target respondents preferred allowing a maintenance request to be submitted without a description, while FR-11 and the current negative test case expect a description. The team must resolve this before changing FR-11, US-11, or the test case.
+The questionnaire findings are preliminary because the target sample is small. They highlighted preferences for typed rent limits, accurate search results, private payment records, maintenance request status, and login before accessing payment or maintenance records. A notable finding concerned maintenance requests: all three target respondents preferred allowing a request to be submitted without an initial description. For this simulated requirements draft, decision RG-01 makes the initial description optional while retaining authentication, a valid rental/property association, and a required issue category. FR-11, US-11, and the test cases have been aligned with this decision. It remains subject to team/instructor review.
 
-See `testing/V-1.0/questionnaire-analysis.md` for the detailed aggregated findings and open decisions. Questionnaire responses are requirements input; they are not software test results.
+See `requirements/V-1.0/stakeholder-analysis.md` and `requirements/V-1.0/requirements-gathering.md` for the simulated stakeholder and elicitation records, and `testing/V-1.0/questionnaire-analysis.md` for detailed aggregated findings. Questionnaire responses are requirements input; they are not software test results.
 
 ### 13.4 Test Execution Summary
 
