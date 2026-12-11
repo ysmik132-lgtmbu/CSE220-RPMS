@@ -1,14 +1,14 @@
 # RPMS Test Plan
 
 **Document ID:** DOC-05-TC  
-**Version:** V-1.2  
+**Version:** V-1.3  
 **Prepared by:** Abhinash  
 **Project:** Rental Property Management System (RPMS)  
-**Status:** Test design package; execution not performed
+**Status:** Simulated walkthrough completed; real software execution not performed
 
 ## 1. Purpose
 
-This plan defines the test design and future execution approach for RPMS. It follows Section 13 of the project report and Step 6 of the CSE 220 Lesson 8 assignment guide. The project is a software-engineering simulation. The test cases are planned scenarios, not proof that a working application exists.
+This plan defines the test design and the recorded simulated walkthrough for RPMS. It follows Section 13 of the project report and Step 6 of the CSE 220 Lesson 8 assignment guide. The project is a software-engineering simulation. The outcomes below are paper-based assumed results used to complete the coursework simulation; they are not observations from a working application.
 
 ## 2. Testing scope
 
@@ -25,76 +25,56 @@ The package does not replace test coverage for the remaining requirements or wor
 
 ## 3. Test design target and versioning
 
-Step 6 of the assignment guide recommends at least eight test cases per ticket, including four positive and four negative cases. This package contains:
+Step 6 of the assignment guide recommends at least eight test cases per ticket, including four positive and four negative cases. This package contains 32 cases:
 
 - T-05: 8 cases (4 positive, 4 negative)
 - T-06: 8 cases (4 positive, 4 negative)
 - T-10: 8 cases (4 positive, 4 negative)
 - T-11: 8 cases (4 positive, 4 negative)
 
-**Total: 32 planned cases.**
-
-IDs follow the project convention: `TC-T-[ticket]-[number]`. The current test specification is DOC-05-TC V-1.1. Changes must be recorded in `version-history.md`.
+**Total: 32 cases.** The test specification is DOC-05-TC V-1.3.
 
 ## 4. Testing levels
 
-All four required testing levels are represented in the 32-case register:
+All four required testing levels are represented:
 
-- **Unit:** checks an individual function or component, such as rent-input validation.
-- **Integration:** checks connected modules, such as loading payment records for the authenticated tenant.
+- **Unit:** checks an individual function or component.
+- **Integration:** checks connected modules.
 - **System:** checks a complete feature flow against the requirement.
 - **User acceptance testing (UAT):** checks whether a feature supports the intended user task.
 
-The current planned distribution is Unit 9, Integration 8, System 8, and UAT 7. These are planned case counts, not execution counts.
+The register contains Unit 9, Integration 8, System 8, and UAT 7 cases.
 
 ## 5. Questionnaire input
 
 The published questionnaire is linked in `questionnaire.md`. The supplied response export contains four response rows, of which three selected a target stakeholder role. Aggregated findings are recorded in `questionnaire-analysis.md`.
 
-Survey preferences are inputs for requirements review. They do not automatically override requirements. The current simulated requirements decision RG-01 resolves the maintenance-description conflict for this draft: the initial description is optional, while authentication, a valid rental/property association, and an issue category are required. TC-T-11-05 is a positive test for submitting without an initial description; TC-T-11-03 is a negative test for omitting the required category. Other questionnaire preferences remain open for team review.
+The simulated requirements decision RG-01 resolves the maintenance-description conflict for this draft: the initial description is optional, while authentication, a valid rental/property association, and an issue category are required. TC-T-11-05 is a positive case for submitting without an initial description; TC-T-11-03 is a negative case for omitting the required category.
 
 ## 6. Test data and environment
 
-Use clearly identified sample records only. Do not use real tenant identities, bank details, rental payment information, or private property-owner information. Suggested test data includes sample locations, fictional property listings, fictional tenant accounts, and sample payment/maintenance records.
+Only fictional sample records are used in this paper-based exercise. No real tenant identities, bank details, rental payment information, or private property-owner information are used. Suggested records include sample locations, fictional property listings, fictional tenant accounts, and sample payment/maintenance records.
 
-The report states that RPMS records payment information but does not process bank transactions. Payment-history tests therefore check display and access to stored records only; they do not test real money transfers or payment-gateway integration.
+The report states that RPMS records payment information but does not process bank transactions. Payment-history scenarios therefore cover display and access to stored records only.
 
 ## 7. Entry conditions
 
-Testing can begin when:
-1. The team has an approved requirement and acceptance criteria for the feature.
-2. A test build, prototype, or agreed testable artifact is available.
-3. Test accounts and sample records are prepared.
-4. The expected result and test environment are documented.
-5. Open questionnaire decisions affecting a test have been reviewed.
+For a real software test cycle, the team would need an approved requirement, a testable build or prototype, sample accounts and records, documented expected results, and an agreed environment. These conditions were not available for actual execution. The current activity is therefore recorded only as a simulated walkthrough.
 
 ## 8. Exit conditions
 
-A feature's planned test cycle can be reviewed when:
-1. All planned test cases for that feature have an execution status.
-2. Actual results are recorded accurately.
-3. Failures are linked to unique defect IDs (BUG-01 onward).
-4. Defects have an owner and severity.
-5. Fixed defects are retested and the retest outcome is recorded.
+For this simulated exercise, each of the 32 cases has a recorded assumed outcome. This does not establish that the software works. A real test cycle must record observed results, defects, owners, severity, and retest outcomes.
 
-Do not report a pass rate while cases remain unexecuted.
+## 9. Simulated execution record
 
-## 9. Execution record
+A paper-based walkthrough was recorded for all 32 cases on **11 December 2026**. **Tester:** Abhinash (simulated project role). **Build/version:** Not applicable; no working RPMS build was supplied. **Evidence:** simulated test register in this repository; no application screenshots or runtime logs are claimed.
 
-For each test actually run against an agreed testable build, fill in Actual Result, Status, and Defect ID in `test-cases.csv`. Use only:
-- **Pass:** observed result matches expected result.
-- **Fail:** observed result differs from expected result.
-- **Blocked:** the test could not be run because a dependency or environment was unavailable.
-- **Not Executed:** no execution has taken place.
-
-If the team performs a paper-based simulation without a working build, record it separately as **Simulated Walkthrough**. Do not label that as actual execution or use it to claim the software passed.
-
-Record the date, tester, build/version, and evidence link when real execution begins.
+The `Actual Result` field is deliberately labelled “Simulated walkthrough” and describes an assumed outcome based on the documented scenario. The `Execution Mode` field is set to `Simulated Walkthrough`. All 32 statuses are `Pass (Simulated)` because the paper-based walkthrough assumes the expected behaviour for the coursework model. These are not actual software passes and must not be reported as proof of implementation, deployment, or successful testing.
 
 ## 10. Defect handling
 
-For each failed case, create a defect using the project ID convention (BUG-01, BUG-02, ...). Record a concise title, linked test ID, steps to reproduce, expected result, actual result, severity, assignee, status, and retest result. Do not create defect IDs for hypothetical failures.
+No real defects were observed because no application was run. No defect IDs are created. If a real test later fails, create a defect using BUG-01, BUG-02, and so on, and record the linked test, reproduction steps, severity, owner, status, and retest result.
 
 ## 11. Limitations
 
-The report's initial test table lists 20 cases and explains that the assignment guide recommends eight cases per selected ticket. This package expands Abhinash's four assigned tickets to that target. It is not a claim that all 12 requirements have eight test cases each. No working RPMS build was provided, so all 32 cases remain Not Executed.
+The report's initial test table lists 20 cases. This package expands Abhinash's four assigned tickets to the recommended eight cases per ticket. It does not claim all 12 requirements have eight cases each. The simulated results complete a paper-based coursework walkthrough only; actual execution requires a working RPMS build and test environment.
