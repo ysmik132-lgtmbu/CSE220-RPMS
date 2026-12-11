@@ -69,7 +69,7 @@ The optional free-text questions B8, C7, D7, and F4 contain no written responses
 | Expected response time (E7) | Within a week: 2; within 2–3 days: 1 |
 | View past requests (E8) | All 3 selected “Yes, only recent ones” |
 
-**Interpretation:** Respondents want to track request status and review recent requests. All three selected allowing a request without a description and asking for details later. This conflicts with the current FR-11-linked test scenario, which treats the description as required and rejects a blank submission. The report and user story currently say a maintenance issue is submitted “with a description.” The team must resolve this requirement conflict before changing the test case or acceptance criteria. Do not silently change FR-11 based on this small sample.
+**Interpretation:** Respondents want to track request status and review recent requests. All three selected allowing a request without a description and asking for details later. This conflicted with the earlier FR-11 wording. For the current simulated requirements draft, the team decision is to make the initial description optional while requiring authentication, a valid rental/property association, and an issue category. The tenant can add or update the description later. This is recorded as decision RG-01 in requirements/V-1.0/requirements-gathering.md and reflected in FR-11, US-11, and TC-T-11-05. The decision remains subject to team/instructor review.
 
 ## 3. General security and usability findings
 
@@ -93,7 +93,7 @@ These scores are descriptive only. The small sample does not support broad concl
 | Q-03 | Failed property image | Feature design proposes placeholder; 2 of 3 prefer an error message | Consider displaying a placeholder with a short error notice; confirm with team. |
 | Q-04 | Missing optional property details | Responses split 2 “Not provided” vs 1 hide | Agree the display rule. |
 | Q-05 | Payment history ordering | 2 prefer oldest first; 1 grouped by month/year | Confirm whether ordering is in scope and add an acceptance criterion if approved. |
-| Q-06 | Blank maintenance description | FR-11 and current negative test require description; all 3 responses prefer allowing later details | Resolve the requirement conflict with the team/instructor before revising FR-11 or TC-T-11-05. |
+| Q-06 | Blank maintenance description | All 3 target respondents prefer adding details later. | Resolved for the current simulated requirements draft: description optional initially; valid tenant, rental/property association, and issue category remain required. Applied to FR-11, US-11, and TC-T-11-05; see RG-01. |
 | Q-07 | Recent maintenance requests | All 3 prefer seeing only recent requests | Define “recent” if this becomes a requirement. |
 
 ## 5. Traceability to the test package
@@ -103,7 +103,7 @@ These scores are descriptive only. The small sample does not support broad concl
 - T-10 findings inform payment-history display, ordering, authentication, and privacy.
 - T-11 findings inform request categories, status tracking, history visibility, and description validation.
 
-The 32 planned test cases remain design artifacts. All execution statuses remain **Not Executed** because no working RPMS build or test environment was supplied. This analysis does not create Pass/Fail results.
+The 32 planned test cases remain design artifacts. TC-T-11-05 now positively checks submission without an initial description, while TC-T-11-03 negatively checks omission of the required issue category. All execution statuses remain **Not Executed** because no working RPMS build or test environment was supplied. This analysis does not create Pass/Fail results.
 
 ## 6. Limitations
 
