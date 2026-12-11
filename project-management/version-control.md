@@ -11,8 +11,9 @@
 |---|---|---:|---|---|
 | Functional Requirements | DOC-02-FR | V-1.0 | `requirements/V-1.0/functional-requirements.md` and CSV | Present; FR-01–FR-12 |
 | Non-Functional Requirements | DOC-03-NFR | V-1.0 | `requirements/V-1.0/non-functional-requirements.md` and CSV | Present; NFR-01–NFR-08 |
-| UML Design | DOC-04-DSGN | V-1.0 | `design/` | Seven PNG exports present; editable Draw.io sources not found in main |
-| Pema Task Specifications | DOC-03-PTS | V-1.0 | Referenced in earlier records but not found in current main tree | Verify/add or correct references |
+| UML Design | DOC-04-DSGN | V-1.0 | `design/` | Seven PNG exports present; editable source files are not required for this submission |
+| Stakeholder Analysis | DOC-02-SA | V-1.0 | `requirements/V-1.0/stakeholder-analysis.md` | Simulated analysis based on questionnaire responses |
+| Requirements Gathering | DOC-02-RG | V-1.0 | `requirements/V-1.0/requirements-gathering.md` | Simulated record based on supplied questionnaire export; includes decision RG-01 |
 | Product Backlog and Sprint Plans | DOC-09-PM | V-1.4 | `project-management/` | Present |
 | Agile Ceremony Records | DOC-07-AC | V-1.1 | `project-management/agile-ceremony-records.md` | Simulated examples, not actual meeting evidence |
 | Gantt Schedule | DOC-09-GANTT | V-1.1 | `project-management/gantt-schedule.csv`, `gantt-chart.svg` | Simulated schedule; confirm dates before calling them actual |
