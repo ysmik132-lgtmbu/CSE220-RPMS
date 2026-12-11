@@ -50,3 +50,11 @@ The Sprint 1 and Sprint 2 boards currently show only Pema as a board member. The
 ## Status and evidence integrity
 
 This is a software engineering design and management exercise. Completing a requirements or design task does not mean that a working RPMS application was implemented, tested, or deployed. Keep those claims separate in DOC-01. Simulated ceremony entries and simulated Gantt dates must remain labeled as simulated; add genuine screenshots or actual meeting notes only if those activities really take place.
+
+## Document version history
+
+| Version | Date | Author | Change description |
+|---|---|---|---|
+| V-1.0 | 11 Dec 2026 | Pema | Initial project-management index for backlog and sprint planning files. |
+| V-1.1 | 11 Dec 2026 | Pema | Added the visual Gantt chart, dated schedule and report-ready Section 11 reference. |
+| V-1.2 | 11 Dec 2026 | Pema | Consolidated the Trello screenshot folder and added the three board links and evidence-status notes. |
