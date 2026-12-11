@@ -14,7 +14,7 @@ These notes address only the tasks assigned to Abhinash in Section 7.3 of the RP
 **Sprint:** SP-1  
 **Priority:** High
 
-**User story:** As a tenant, I want to search properties by location and price so that I can find suitable rentals.
+**User story:** As a tenant, I want to search properties by location, property type, and price so that I can find suitable rentals.
 
 ### Proposed search view
 
