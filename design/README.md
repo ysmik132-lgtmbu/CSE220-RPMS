@@ -1,4 +1,4 @@
-# RPMS Design Diagrams
+# UML Design Diagrams and Requirements
 
 
 
@@ -6,5 +6,7 @@
 - Class Diagram
 - Sequence Diagram
 - Activity Diagram
+-As well as the requirements listed
 
-Project: Rental Property Management System (RPMS), Version 1.0.
+
+Project: Rental Property Management System (RPMS)
