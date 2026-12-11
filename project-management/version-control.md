@@ -28,7 +28,7 @@ The following entries are based on the repository commit and pull-request histor
 |---|---|---|---|
 | 11 Dec 2026 | Bhudev requirements and design contribution merged | [PR #1](https://github.com/ysmik132-lgtmbu/CSE220-RPMS/pull/1); merge commit `916be87` | Merged into `main` |
 | 11 Dec 2026 | Pema project-management contribution merged | [PR #2](https://github.com/ysmik132-lgtmbu/CSE220-RPMS/pull/2); merge commit `24a41ad` | Merged into `main` |
-| 11 Dec 2026 | Pema added task specifications, Gantt schedule/chart, ceremony records, Trello screenshots and board links; removed redundant empty screenshot placeholders; restored shared design files and added report-ready Sections 10 and 16 | Pema branch commits including `ad9e736`, `2e6275b`, `dd8b57d`, `a4fb9e1`, `1b0c3cc`, `f51d0f1`, and `308b206` | Submitted in follow-up PR #3; merge status recorded after review |
+| 11 Dec 2026 | Pema added task specifications, Gantt schedule/chart, ceremony records, Trello screenshots and board links; removed redundant empty screenshot placeholders; restored shared design files and added report-ready Sections 10 and 16 | Follow-up PR #3; merge commit `2f43b3e` | Merged into `main` |
 
 ## 3. Document version history
 
