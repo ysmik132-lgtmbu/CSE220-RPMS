@@ -29,7 +29,7 @@
 | 11 Dec 2026 | Pema project-management contribution | [PR #2](https://github.com/ysmik132-lgtmbu/CSE220-RPMS/pull/2) | Merged into main |
 | 11 Dec 2026 | Pema follow-up project-management changes | [PR #3](https://github.com/ysmik132-lgtmbu/CSE220-RPMS/pull/3) | Merged into main |
 | 11 Dec 2026 | Bhudev requirements and UML export update | [PR #5](https://github.com/ysmik132-lgtmbu/CSE220-RPMS/pull/5) | Merged into main |
-| 11 Dec 2026 | Abhinash testing package, questionnaire record/analysis, report-ready Section 13, and project audit | [PR #6 — to be verified after creation] | Pending review; do not call merged until GitHub confirms |
+| 11 Dec 2026 | Abhinash testing package, questionnaire record/analysis, report-ready Section 13, and project audit | [PR #7](https://github.com/ysmik132-lgtmbu/CSE220-RPMS/pull/7) | Pending review; do not call merged until GitHub confirms |
 
 ## 3. Document version history
 
