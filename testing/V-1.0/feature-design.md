@@ -19,6 +19,7 @@ These notes address only the tasks assigned to Abhinash in Section 7.3 of the RP
 ### Proposed search view
 
 - Location field.
+- Property type field.
 - Minimum rent field.
 - Maximum rent field.
 - Search / Apply Filters action.
@@ -26,13 +27,13 @@ These notes address only the tasks assigned to Abhinash in Section 7.3 of the RP
 - Results list showing a short property summary and a link to its detail view.
 - No-results message when no listing matches.
 
-The project scope also mentions property type and availability as search criteria. FR-05 explicitly names location and price range, so those two filters are the required baseline.
+D-ACT-01 shows location, property type, and price as the property search criteria. The search view therefore includes all three.
 
 ### Proposed validation and behaviour
 
 - Rent values must be valid non-negative numbers.
 - The minimum rent must not exceed the maximum rent, subject to the team's decision on whether to warn or automatically swap values.
-- Results should match the selected location and price range.
+- Results should match the selected location, property type, and price range.
 - Clearing filters should return the search view to its default state.
 - A search with no matching listings should show a helpful empty state rather than unrelated results.
 
@@ -44,7 +45,7 @@ The current simulated test case TC-T-05-05 uses validation feedback as its expec
 
 ### Acceptance criteria from the report
 
-A tenant can filter properties by location and price, and results match the selected filters.
+A tenant can filter properties by location, property type, and price, and results match the selected filters.
 
 ## T-06 — Property Detail View
 
@@ -108,27 +109,24 @@ A tenant can view payment records associated with their rental, and another tena
 **Sprint:** SP-2  
 **Priority:** Medium
 
-**User story:** As a tenant, I want to submit and track a maintenance request, even if I need to add the full description later, so that I can report a property problem quickly.
+**User story:** As a tenant, I want to submit and track a maintenance request with a description so that I can report a property problem.
 
 ### Proposed request form and status view
 
 - Authenticated tenant account.
-- Valid rental/property association belonging to the tenant.
-- Required issue category.
-- Optional description at initial submission.
+- Valid property association belonging to the tenant.
+- Required issue description.
 - Confirmation that the request was received.
-- Initial trackable status.
+- Initial status of Open.
 - List of the tenant's submitted requests and their current statuses.
-- Ability to add or update the description after submission.
+- Owner can update the status to In Progress and then Resolved.
 - Clear empty state when the tenant has no requests.
 
-### Questionnaire finding and resolved project decision
+### Diagram alignment
 
-All three target stakeholder respondents selected “allow it and ask for details later” for a maintenance request submitted without a description.
+All three target stakeholder respondents preferred allowing a request without an initial description. However, D-ACT-02 shows a required description: when no description is provided, the tenant returns to the form instead of submitting. The written requirement and test design follow that existing diagram.
 
-**Decision RG-01 for this simulated project:** The description is optional at initial submission. A request still requires an authenticated tenant, a valid rental/property association, and an issue category. The request receives a trackable initial status, and the tenant can add or update its description later.
-
-This decision has been applied consistently to FR-11, US-11, the backlog acceptance criteria, and test case TC-T-11-05. TC-T-11-03 checks the negative case of submitting without the required issue category. The decision is recorded in `requirements/V-1.0/requirements-gathering.md` and remains subject to team/instructor review.
+The request is linked to a property as shown in D-CL-01. Its status starts as Open and is updated by the owner to In Progress and then Resolved, as shown in D-ACT-02. The diagrams do not show an issue-category field, so the form does not list one as a required field.
 
 All three respondents wanted to view only recent past requests. The word “recent” has no agreed time period yet, so it is not added as a measurable requirement in this version.
 
