@@ -18,7 +18,7 @@ This is a working checklist. It distinguishes completed documentation updates fr
 | Trello | No changes requested. Existing boards and cards are left untouched. |
 | Trello screenshots | Team confirms screenshot evidence is already done. No screenshot changes are planned. |
 | T-09 ownership difference | Left unchanged because it is a minor documentation discrepancy and not necessary to resolve at this stage. |
-| Test execution | No working RPMS build or test environment was supplied. All test cases remain Not Executed. |
+| Test execution | A paper-based simulated walkthrough is recorded for all 32 Abhinash cases. No working RPMS build or actual software execution is claimed. |
 
 ## 2. Requirements and stakeholder documentation
 
@@ -33,14 +33,15 @@ The supplied export contained four rows: three target stakeholder roles and one 
 ## 3. Testing package
 
 Abhinash's package covers assigned tasks T-05, T-06, T-10, and T-11:
-- 32 planned cases total.
+- 32 cases total.
 - Eight cases per ticket: four positive and four negative.
 - All four testing levels represented: Unit, Integration, System, and UAT.
-- Test cases remain Not Executed.
-- TC-T-11-05 is now a positive case for submitting without an initial description.
-- TC-T-11-03 is now a negative case for submitting without the required issue category.
+- All 32 cases have simulated result notes and the execution mode `Simulated Walkthrough`.
+- All 32 are marked `Pass (Simulated)`; this is a paper-based coursework outcome, not an actual software pass.
+- TC-T-11-05 is a positive case for submitting without an initial description.
+- TC-T-11-03 is a negative case for submitting without the required issue category.
 
-Questionnaire responses are requirements input, not test execution results. No Pass/Fail claims are made.
+Questionnaire responses are requirements input, not test execution results. No real application execution, build, runtime logs, or software pass rate is claimed.
 
 ## 4. GitHub status
 
@@ -56,15 +57,15 @@ Do not claim PR #7 is merged until GitHub confirms it.
 
 ### Abhinash
 - Keep the test cases, test summary, feature design notes, and questionnaire analysis aligned with FR-11/US-11.
-- Keep all tests Not Executed unless an actual testable build is made available.
+- Keep the simulated status labels visible if the results are used in the report.
 - Review PR #7 after the final updates.
 
 ### Whole team
 - Review and approve the simulated requirements decision RG-01.
 - Finish any remaining repository updates.
-- Update the final DOCX report at the end, including the approved requirements, stakeholder analysis, questionnaire findings, testing summary, and version history.
+- Update the final DOCX report at the end, including the approved requirements, stakeholder analysis, questionnaire findings, simulated testing summary, and version history.
 - Complete the final formatting, references, names, and submission checks at that stage.
 
 ## 6. Simulation and evidence integrity
 
-RPMS is a software-engineering simulation. The stakeholder analysis and requirements-gathering record are simulated coursework documents based on the supplied questionnaire response export. They do not claim extra interviews or workshops. Planned test cases are not evidence that the application was implemented, deployed, or successfully tested.
+RPMS is a software-engineering simulation. The stakeholder analysis, requirements-gathering record, and test walkthrough are simulated coursework records. The test outcomes are assumed paper-based results, not observed application behaviour. They do not claim that the application was implemented, deployed, or successfully tested.
