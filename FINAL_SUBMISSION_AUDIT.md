@@ -14,7 +14,6 @@ This checklist separates completed repository documentation from work intentiona
 |---|---|
 | UML editable source files | Not required based on the team's clarification. Seven UML PNG exports are retained. |
 | Final DOCX report | Deferred until the end. Synchronize it after repository documentation is finalized. |
-| Maintenance description conflict | Decision RG-01: initial description optional; authenticated tenant, valid rental/property association, and issue category remain required. Tenant may add/update the description later. |
 | Stakeholder and requirements-gathering documentation | Included under `requirements/V-1.0/` as simulated coursework records. Four response rows were supplied; only aggregated findings are included. |
 | Trello | Existing boards and cards are left untouched. |
 | Trello screenshots | Team confirms screenshot evidence is complete. Existing screenshot files are retained. |
@@ -66,7 +65,6 @@ The latest README and audit restoration is on `main` through PR #10. PR #7's tes
 - The README and audit restoration is complete and merged through PR #10.
 
 ### Whole team
-- Review and confirm decision RG-01 and the corresponding FR-11 / US-11 wording.
 - Update the final DOCX report at the end, including approved requirements, stakeholder analysis, questionnaire findings, simulated testing summary, and version history.
 - Complete final formatting, references, names, and submission checks at that stage.
 
