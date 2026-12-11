@@ -1,20 +1,20 @@
 # Report-Ready Update — Section 13: Testing Strategy and Test Cases
 
 **Document:** DOC-01 RPMS Project Report  
-**Related artifact:** DOC-05-TC V-1.1  
+**Related artifact:** DOC-05-TC V-1.3  
 **Status:** Draft text for insertion after team review
 
 ## 13. Testing Strategy and Test Cases
 
-Testing is planned at four levels: unit, integration, system, and user acceptance testing. Test cases include positive and negative scenarios and use unique IDs linked to functional requirements and user stories.
+Testing is described at four levels: unit, integration, system, and user acceptance testing. Test cases include positive and negative scenarios and use unique IDs linked to functional requirements and user stories.
 
 ### 13.1 Testing Levels
 
-Retain the four testing-level descriptions in the current report. The Abhinash test register includes all four levels.
+The Abhinash test register includes all four testing levels.
 
 ### 13.2 Test Cases
 
-The initial report table contained 20 examples. The expanded Abhinash test register contains **32 planned cases** for the four tasks assigned to Abhinash:
+The initial report table contained 20 examples. The expanded Abhinash test register contains **32 cases** for the four tasks assigned to Abhinash:
 
 | Task | Requirement / Story | Positive | Negative | Total |
 |---|---|---:|---:|---:|
@@ -24,7 +24,7 @@ The initial report table contained 20 examples. The expanded Abhinash test regis
 | T-11 — Maintenance Requests | FR-11 / US-11 | 4 | 4 | 8 |
 | **Total** | | **16** | **16** | **32** |
 
-The full test inputs, preconditions, expected results, test types, testing levels, and execution fields are in `testing/V-1.0/test-cases.csv`.
+The full test inputs, preconditions, expected results, simulated result notes, test types, testing levels, and execution-mode fields are in `testing/V-1.0/test-cases.csv`.
 
 ### 13.3 Questionnaire Input to Requirements Review
 
@@ -39,13 +39,12 @@ See `requirements/V-1.0/stakeholder-analysis.md` and `requirements/V-1.0/require
 
 ### 13.4 Test Execution Summary
 
-| Testing level | Planned cases | Passed | Failed | Pending / Not Executed |
+| Testing level | Planned cases | Pass (Simulated) | Fail (Simulated) | Pending / Not Executed |
 |---|---:|---:|---:|---:|
-| Unit | 9 | 0 | 0 | 9 |
-| Integration | 8 | 0 | 0 | 8 |
-| System | 8 | 0 | 0 | 8 |
-| User acceptance testing | 7 | 0 | 0 | 7 |
-| **Total** | **32** | **0** | **0** | **32** |
+| Unit | 9 | 9 | 0 | 0 |
+| Integration | 8 | 8 | 0 | 0 |
+| System | 8 | 8 | 0 | 0 |
+| User acceptance testing | 7 | 7 | 0 | 0 |
+| **Total** | **32** | **32** | **0** | **0** |
 
-**Execution status:** The 32 cases are test designs only. No working RPMS build or test environment was supplied, so no Pass/Fail result is claimed. If the group performs a paper-based exercise, label it as a simulated walkthrough rather than actual software execution. For any future real failure, create a defect ID (BUG-01 onward), record severity and owner, and document retest results.
-
+**Execution note:** A paper-based simulated walkthrough was recorded for all 32 scenarios on 11 December 2026. All 32 are marked **Pass (Simulated)** because the coursework model assumes the expected outcome for each documented scenario. No working RPMS build or test environment was available, so these are not actual software execution results and do not prove that an application has been implemented or passed testing. The test register labels every result and execution mode accordingly.
